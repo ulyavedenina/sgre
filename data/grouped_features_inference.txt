@@ -1,0 +1,177 @@
+congestive heart failure: haspresence={absent,present,uncertain}, hasseverity={marked,mild,minimal,moderate,severe}
+nasogastric tube: haspresence={absent,present,uncertain}, locatedat={Bronchial tree,abdoman,below diaphragm,body of stomach,chest,esophagogastric junction,esophagus,gastric fundus,gastroesophageal junction,gastrointestinal tract structure,hiatal hernia,main stem bronchu,mediastinum,mid esophagus,nasogastric tube,ng tube tip,oropharyngeal,respiratory diaphragm,stomach,structure of hemidiaphragm,study context}, tipat={abdoman,antrum of the stomach,below diaphragm,body of stomach,cardia of stomach,duodenum,esophagogastric junction,esophagus,gastric fundus,gastroduodenal junction,gastroesophageal junction,main stem bronchu,ng tube tip,quadrant,respiratory diaphragm,stomach,structure of carina,subdiaphragmatic region,superior vena cava structure}
+nodule of lung: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={lobe,lung}
+ng tube tip: haspresence={absent,present,uncertain}, locatedat={abdoman,antrum of the stomach,below diaphragm,duodenum,esophagogastric junction,nasogastric tube,ng tube tip,respiratory diaphragm,stomach}
+aeration: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={lobe,lung,retrocardiac region}
+opacification: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasmorphology={annular,bullous,calcified,cavitary,concave,convex,curvilinear,cylindrical,cystic,fusiform,hazy,ill-defined,ill_defined,linear,lobulated,metallic,nodular,notched,ovoid,plate-like,radiolucent,radiopaque,reticular,reticulonodular,round,smooth,spiculated,spiral-coil,translucent,tubular,wedge,well-defined}, hasregion={central,lower,middle,peripheral,upper}, locatedat={anatomical base,basal segment of lung,chest wall structure,hemithoracic structure,hilar area,lobe,lung,lung basis,retrocardiac region}
+granuloma: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasmorphology={annular,bullous,calcified,cavitary,concave,convex,curvilinear,cylindrical,cystic,fusiform,hazy,ill-defined,linear,lobulated,metallic,nodular,notched,ovoid,plate-like,radiolucent,radiopaque,reticular,reticulonodular,round,smooth,spiculated,spiral-coil,translucent,tubular,wedge,well-defined}, hasregion={central,lower,middle,peripheral,upper}, locatedat={aspect,hemithoracic structure,liver dome,lobe,lung,structure of apex of lung}
+hila: haspresence={absent,present,uncertain}
+fibrotic change: haspresence={absent,present,uncertain}, locatedat={lung,structure of apex of lung}
+consolidation: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, hasseverity={marked,mild,minimal,moderate,severe}, locatedat={anatomical base,basal lung,basal segment of lung,hemithoracic structure,lobe,lung,perihilar,retrocardiac,suprahilar region}
+vasculature of lung: haspresence={absent,present,uncertain}
+hypervolemia finding: haspresence={absent,present,uncertain}, hasseverity={marked,mild,minimal,moderate,severe}
+pulmonary opacification: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={basal segment of lung,lobe,lung}
+pulmonary abnormality: haspresence={absent,present,uncertain}
+lobe consolidation: haspresence={absent,present,uncertain}, hasregion={central,lower,middle,peripheral,upper}, locatedat={lobe,lung}
+subclavian picc line: haspresence={absent,present,uncertain}
+pulmonary emphysema: haspresence={absent,present,uncertain}, hasseverity={marked,mild,minimal,moderate,severe}, locatedat={chest wall structure,lung,neck}
+pneumonia: haspresence={absent,present,uncertain}, hasdistribution={diffuse,focal,multifocal,patchy}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={base of prostate,lingula of left lung,lobe,lung,parenchyma,retrocardiac,structure of parenchyma of lung}
+bronchiectasis: haspresence={absent,present,uncertain}, locatedat={lung}
+et tube: haspresence={absent,present,uncertain}, hassizeunit={%,cm,mm}, tipat={airway structure,bone structure of clavicle,carinal angle,clavicular head,clavicular level,distal trachea,esophagogastric junction,et tube tip,main bronchu,main stem bronchu,mainstem,margin clavicle,mid clavicular head,stomach,structure of carina,structure of thoracic inlet,subclavicular approach,thoracic trachea,trachea}
+abnormally opaque structure morphologic abnormality: haspresence={absent,present,uncertain}, hasdistribution={diffuse,focal,multifocal,patchy}, haslaterality={bilateral,left,midline,right,unilateral}, hasmorphology={annular,bullous,calcified,cavitary,concave,convex,curvilinear,cylindrical,cystic,fusiform,hazy,ill-defined,ill_defined,linear,lobulated,metallic,nodular,notched,ovoid,plate-like,radiolucent,radiopaque,reticular,reticulonodular,round,smooth,spiculated,spiral-coil,translucent,tubular,wedge,well-defined,well_defined}, hasregion={central,lower,middle,peripheral,upper}, hasseverity={marked,mild,minimal,moderate,severe}, hassizeunit={%,cm,mm}, locatedat={anatomical base,anterior interspace,anterior mediastinum,apex,basal,basal segment of lung,base of prostate,bone structure of rib,cardiac border,cardiophrenic region,cardiophrenic sulcus,chest,chest wall structure,hemithoracic structure,hila,hilus,infrahilar region,juxtacardiac angle,limb structure,lobe,lung,mediastinum,mid and lobe,mid lung,mid lung region,perihilar,posterior chest wall,retrocardiac,retrocardiac region,retrocardiac space,sixth anterior rib,thoracic spine structure,vertebral column}
+x ray of chest pleural effusion: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, hasseverity={marked,mild,minimal,moderate,severe}, hassizeunit={%,cm,mm}, locatedat={anatomical base,basal segment of lung,base of prostate,calf,chest,chest wall structure,costophrenic sulcus,cp angle,hemithorace,hemithoracic structure,lobe,lung,lung basis,mid hemithorax,pleura,pleural cavity,pleural sinus,posterior pleural sinuse,structure of hemidiaphragm}
+lung clarity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={lung}
+hyperexpanded lung: haspresence={absent,present,uncertain}, locatedat={lung}
+study: hasacquisitionmode={portable,standard}, haspatientposition={semi-erect,semi_erect,sitting-upright,sitting_upright,supine,upright}, hasprojection={ap,decubitus,lateral,lordotic,oblique,pa}
+perihilar opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={lung,perihilar}
+pulmonary vascular congestion: haspresence={absent,present,uncertain}, hasseverity={marked,mild,minimal,moderate,severe}, locatedat={hila,lung}
+pacer lead: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={chest,chest wall structure,coronary sinus structure,coronary veins,heart,heart atrium,heart ventricle,lung}
+ij line: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, tipat={caval-atrial junction,heart atrium,heart ventricle,internal jugular vein structure,mid svc,origin of the svc,slow vital capacity,structure of brachiocephalic vein,superior cavoatrial junction,superior svc,superior vena cava right atrial junction,superior vena cava structure,svc/brachiocephalic junction}
+bibasilar opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={basal segment of lung,lung}
+pneumothorax: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasseverity={marked,mild,minimal,moderate,severe}, hassizeunit={%,cm,mm}, locatedat={anatomical base,anterior chest wall structure,apex,apical lung,chest,chest wall structure,fissure,hemithoracic structure,lobe,lung,pleura,pleura leave,pleural cavity,structure of apex of lung}
+edema: haspresence={absent,present,uncertain}, hasseverity={marked,mild,minimal,moderate,severe}, locatedat={bilateral lungs,lobe,lung,lung basis,region supraclavicular}
+cardiac pacer: haspresence={absent,present,uncertain}, locatedat={chest,chest wall structure,heart,heart atrium,heart ventricle,side,subclavicular approach,whole body}
+aortic arch calcification: haspresence={absent,present,uncertain}, hasmorphology={annular,bullous,calcified,cavitary,concave,convex,curvilinear,cylindrical,cystic,fusiform,hazy,ill-defined,linear,lobulated,metallic,nodular,notched,ovoid,plate-like,radiolucent,radiopaque,reticular,reticulonodular,round,smooth,spiculated,spiral-coil,translucent,tubular,wedge,well-defined}
+infiltration: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={anatomical base,lung}
+atelectasis: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasmorphology={annular,bullous,calcified,cavitary,concave,convex,curvilinear,cylindrical,cystic,fusiform,hazy,ill-defined,linear,lobulated,metallic,nodular,notched,ovoid,plate-like,plate_like,radiolucent,radiopaque,reticular,reticulonodular,round,smooth,spiculated,spiral-coil,translucent,tubular,wedge,well-defined,well_defined}, hasregion={central,lower,middle,peripheral,upper}, hasseverity={marked,mild,minimal,moderate,severe}, locatedat={anatomical base,basal opacity,basal segment of lung,base of prostate,basilar,cardiophrenic region,chest,costophrenic sulcus,cp angle,hemithoracic structure,lobe,lung,lung basis,mid hemithorax,mid lung,perihilar,pleura,retrocardiac,retrocardiac airspace,retrocardiac area,retrocardiac region,retrocardiac space,structure of parenchyma of lung}
+sternotomy procedure: haspresence={absent,present,uncertain}
+aortic knob calcification: haspresence={absent,present,uncertain}, hasmorphology={annular,bullous,calcified,cavitary,concave,convex,curvilinear,cylindrical,cystic,fusiform,hazy,ill-defined,linear,lobulated,metallic,nodular,notched,ovoid,plate-like,radiolucent,radiopaque,reticular,reticulonodular,round,smooth,spiculated,spiral-coil,translucent,tubular,wedge,well-defined}
+pulmonary edema: haspresence={absent,present,uncertain}, hasdistribution={diffuse,focal,multifocal,patchy}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, hasseverity={marked,mild,minimal,moderate,severe}, locatedat={lung,lung basis,mediastinal space,parenchyma}
+chronic obstructive airway disease: haspresence={absent,present,uncertain}
+basilar opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={lung,vertebral column}
+airspace consolidation: haspresence={absent,present,uncertain}, locatedat={lung}
+hyperdistention: haspresence={absent,present,uncertain}, locatedat={lung,lung field}
+pulmonary vascular engorgement: haspresence={absent,present,uncertain}, hasseverity={marked,mild,minimal,moderate,severe}
+density: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={anatomical base,axilla,basal segment of lung,bone structure of first rib,bone structure of humerus,bone structure of scapula,heart,hemithoracic structure,lobe,lung,mediastinum,minor fissure,neck,soft tissue,structure of apex of heart,subcutaneous tissue}
+artificial cardiac pacemaker: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={anterior axillary,anterior axillary region,axilla,chest,chest wall structure,heart,heart atrium,heart ventricle,left sided,pectoral,pectoral region structure,side,subclavicular approach}
+base opacity: haspresence={absent,present,uncertain}, hasregion={central,lower,middle,peripheral,upper}, locatedat={basal segment of lung,lung}
+osseous structure: haspresence={absent,present,uncertain}
+deformity of rib: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={bone structure of rib}
+airspace opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={lung}
+cardiomegaly: haspresence={absent,present,uncertain}, hasseverity={marked,mild,minimal,moderate,severe}, locatedat={cardiac mediastinal silhouette,cardiac shadow viewed radiologically,heart,mediastinum}
+nodule: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasmorphology={annular,bullous,calcified,cavitary,concave,convex,curvilinear,cylindrical,cystic,fusiform,hazy,ill-defined,linear,lobulated,metallic,nodular,notched,ovoid,plate-like,radiolucent,radiopaque,reticular,reticulonodular,round,smooth,spiculated,spiral-coil,translucent,tubular,wedge,well-defined}, hasregion={central,lower,middle,peripheral,upper}, locatedat={bone structure of rib,lung}
+vascular congestion: haspresence={absent,present,uncertain}, hasseverity={marked,mild,minimal,moderate,severe}
+retrocardiac opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={chest,lung,retrocardiac area,retrocardiac region,retrocardiac space}
+hilar abnormality: haspresence={absent,present,uncertain}
+interstitial abnormality: haspresence={absent,present,uncertain}, locatedat={lung,lung basis}
+calcification of the aorta: haspresence={absent,present,uncertain}, hasdistribution={diffuse,focal,multifocal,patchy}, hasmorphology={annular,bullous,calcified,cavitary,concave,convex,curvilinear,cylindrical,cystic,fusiform,hazy,ill-defined,linear,lobulated,metallic,nodular,notched,ovoid,plate-like,radiolucent,radiopaque,reticular,reticulonodular,round,smooth,spiculated,spiral-coil,translucent,tubular,wedge,well-defined}, locatedat={aorta,aortic arch structure,aortic arch vessel,aortic knob,ascend aorta,descending aorta,thoracic aorta}
+mediastinal emphysema: haspresence={absent,present,uncertain}
+parenchymal opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={lung,lung basis,parenchyma}
+pulmonary opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={cardiophrenic sulcus,lobe,lung,mid lung,mid lung periphery}
+lobe opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={lobe,lung,structure of lobe of lung}
+lung opacification: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={lung}
+ground glass opacity: haspresence={absent,present,uncertain}, locatedat={lung}
+aorta abnormality: haspresence={absent,present,uncertain}
+fracture: haspresence={absent,present,uncertain}
+cardiac shadow viewed radiologically: haspresence={absent,present,uncertain}
+port a cath catheter: haspresence={absent,present,uncertain}, locatedat={axilla,caval-atrial junction,chest,chest wall structure,heart atrium,internal jugular vein structure,pectoral,pectoral region structure,side,slow vital capacity,subclavicular approach,superior vena cava structure,whole body}, tipat={atriocaval junction,caval-atrial junction,heart atrium,inferior vena cava structure,junctional,mid svc,port-a-cath tip,proximal atrium,slow vital capacity,structure of azygous vein,superior vena cava structure,svc atrium junction,svc/cavoatrial junction}
+sternotomy wire: haspresence={absent,present,uncertain}, locatedat={chest,chest wall structure,heart,mediastinum,neck,sternum}
+apical opacity: haspresence={absent,present,uncertain}
+base opacification: haspresence={absent,present,uncertain}, locatedat={lung}
+effusion: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}
+lung consolidation: haspresence={absent,present,uncertain}, hasregion={central,lower,middle,peripheral,upper}, locatedat={lobe,lung}
+insertion of pleural tube drain: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}
+pleural drainage catheter: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={chest,lung,pleura}
+pulmonary artery flotation catheter: haspresence={absent,present,uncertain}
+hydropneumothorax: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}
+hilar silhouette: haspresence={absent,present,uncertain}
+intrathoracic process: haspresence={absent,present,uncertain}
+hilar contour: haspresence={absent,present,uncertain}
+chest tubes: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={chest,chest tubes,chest wall structure,hemithorace,hemithoracic structure,lung,mediastinum,pleura,pleural cavity,structure of carina}
+acute cardiopulmonary disease: haspresence={absent,present,uncertain}
+retrocardiac opacification: haspresence={absent,present,uncertain}
+thickening of pleura: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={apex,apical pleura,chest,chest wall structure,cp angle,hemithoracic structure,lung,pleura,pleural cavity,structure of apex of lung}
+alveolar infiltrate: haspresence={absent,present,uncertain}
+swollen lymph node: haspresence={absent,present,uncertain}
+aortic tortuosity: haspresence={absent,present,uncertain}, locatedat={Descending aorta,aorta,ascend aorta,descending aorta,mediastinum,thoracic aorta}
+pleural fluid: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={anatomical base,base of prostate,cardiophrenic sulcus,chest,chest wall structure,cp angle,fissure,hemithoracic structure,lobe,lung,mediastinum,pleura,pleural cavity,structure of hemidiaphragm}
+line specimen: haspresence={absent,present,uncertain}
+apical scarring: haspresence={absent,present,uncertain}, locatedat={lung,structure of apex of lung}
+mid lung opacity: haspresence={absent,present,uncertain}, locatedat={lung}
+lobe opacification: haspresence={absent,present,uncertain}, locatedat={lung}
+feed tube: haspresence={absent,present,uncertain}, tipat={duodenum,esophagogastric junction,esophagus,stomach,structure of carina}
+hiatal hernia: haspresence={absent,present,uncertain}
+hilar structure: haspresence={absent,present,uncertain}
+alveolar opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={hemithoracic structure,lung}
+cardiac silhouette enlargement: haspresence={absent,present,uncertain}
+surgical clips: haspresence={absent,present,uncertain}, locatedat={abdoman,axilla,back,bone structure of rib,breast,breast tissue,chest,chest wall structure,epigastrium,esophagogastric junction,gastric fundus,hemithoracic structure,hila,lung,mediastinal border,mediastinum,neck,quadrant,respiratory diaphragm,soft tissue,structure of thoracic inlet,subclavian region,thyroid bed}
+lung opacity: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={lung,lung basis}
+jugular line: haspresence={absent,present,uncertain}
+hilar contour abnormality: haspresence={absent,present,uncertain}
+mediastinal abnormality: haspresence={absent,present,uncertain}
+volume loss: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={anatomical base,hemithoracic structure,lobe,lung,lung basis}
+pigtail pleural catheter: haspresence={absent,present,uncertain}
+cardiopulmonary abnormality: haspresence={absent,present,uncertain}
+infection: haspresence={absent,present,uncertain}
+peripherally inserted central catheter physical object: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, tipat={aortocaval junction,atrium inflow tract,axilla,blood vessel,bone structure of clavicle,brachiocephalic superior vena caval junction,brachiocephalic vein junction,brachiocephalic/svc junction,brachycephalic vein,cava atrial junction,caval-atrial junction,cavoatrial junction svc-ra,clavicular head,heart atrium,jugular vein brachiocephalic vein junction,junction of svc and brachiocephalic vein,low superior vena cava,mid svc,mid-to-upper svc,neck,origin of svc,origin of the svc,proximal svc,slow vital capacity,structure of axillary vein,structure of azygous vein,structure of brachiocephalic vein,structure of subclavian vein,subclavian svc junction,superior cavoatrial junction,superior vena cava structure,svc brachiocephalic confluence,svc mid distal,svc ra junction,svc/cavoatrial junction}
+lung hyperinflation: haspresence={absent,present,uncertain}, locatedat={lung}
+bony structure: haspresence={absent,present,uncertain}
+subcutaneous gas: haspresence={absent,present,uncertain}
+lobe collapse: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, hasregion={central,lower,middle,peripheral,upper}, locatedat={lung}
+pericardial effusion: haspresence={absent,present,uncertain}
+elevated pulmonary venous pressure: haspresence={absent,present,uncertain}
+low lung volume: haspresence={absent,present,uncertain}
+lung mass: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={lobe,lung}
+lung expansion: haspresence={absent,present,uncertain}
+hemidiaphragm elevation: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}
+cardiopulmonary process: haspresence={absent,present,uncertain}
+structure of parenchyma of lung: haspresence={absent,present,uncertain}, locatedat={lung}
+thoracostomy tube: haspresence={absent,present,uncertain}
+hyperemia: haspresence={absent,present,uncertain}
+mediastinal shift: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}
+ij catheter: haspresence={absent,present,uncertain}
+pulmonary venous pressure: haspresence={absent,present,uncertain}
+mediastinal contour: haspresence={absent,present,uncertain}
+lung abnormality: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={lung,lung basis}
+subclavian line: haspresence={absent,present,uncertain}
+hilar mass: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={hila}
+mediastinal silhouette: haspresence={absent,present,uncertain}
+orogastric tube: haspresence={absent,present,uncertain}, tipat={abdoman,esophagogastric junction,esophagus,fundus,quadrant,stomach,structure of hemidiaphragm}
+trach tube: haspresence={absent,present,uncertain}
+biomedical tube device: haspresence={absent,present,uncertain}
+support device: haspresence={absent,present,uncertain}
+bronchial wall thickening: haspresence={absent,present,uncertain}, locatedat={lung}
+mass of body structure: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={aorta,hila,lung,pulmonary artery structure}
+dilatation of pulmonary artery disorder: haspresence={absent,present,uncertain}
+pleural abnormality: haspresence={absent,present,uncertain}
+rib fractures: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={apical rib,bone structure of rib,chest,chest wall structure,lung}
+cardiac mediastinal silhouette: haspresence={absent,present,uncertain}
+lung: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}
+pleural surface: haspresence={absent,present,uncertain}
+vascular plethora: haspresence={absent,present,uncertain}
+abnormal degeneration: haspresence={absent,present,uncertain}, hasseverity={marked,mild,minimal,moderate,severe}, locatedat={acromioclavicular joint,acromioclavicular joint structure,chest,chest wall structure,glenohumeral joint,lumbar spine structure,lung,mid thoracic spine,pectoral girdle structure,shoulder,thoracic spine region,thoracic spine structure,thoracolumbar junction,thoracolumbar vertebral column,vertebral column}
+collapse finding: haspresence={absent,present,uncertain}
+pigtail catheters: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={abdoman,abdominal quadrant,anatomical base,basal segment of lung,chest,hemithoracic structure,inferior hemithorax,lung,pleura,pleura leave,pleural cavity,respiratory diaphragm,x-ray of chest: pleural effusion}
+aortic unfolding: haspresence={absent,present,uncertain}
+monitoring action: haspresence={absent,present,uncertain}
+tortuous aorta: haspresence={absent,present,uncertain}
+subcutaneous air: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}, locatedat={abdominal wall structure,cervical region (surface region of back),chest,chest wall structure,neck,region supraclavicular,soft tissue,subcutaneous tissue,thoracoabdominal wall}
+free air: haspresence={absent,present,uncertain}
+hilar congestion: haspresence={absent,present,uncertain}
+central venous catheter device: haspresence={absent,present,uncertain}
+enteric tube: haspresence={absent,present,uncertain}
+surgical sutures: haspresence={absent,present,uncertain}
+cardiomediastinal contour: haspresence={absent,present,uncertain}
+heart: haspresence={absent,present,uncertain}
+lung diseases interstitial: haspresence={absent,present,uncertain}
+interstitial marking: haspresence={absent,present,uncertain}, haslaterality={bilateral,left,midline,right,unilateral}
+pleural catheter: haspresence={absent,present,uncertain}
+aortic abnormality: haspresence={absent,present,uncertain}, hasmorphology={annular,bullous,calcified,cavitary,concave,convex,curvilinear,cylindrical,cystic,fusiform,hazy,ill-defined,linear,lobulated,metallic,nodular,notched,ovoid,plate-like,radiolucent,radiopaque,reticular,reticulonodular,round,smooth,spiculated,spiral-coil,translucent,tubular,wedge,well-defined}
+cp angle blunt: haspresence={absent,present,uncertain}
+mediastinal contour abnormality: haspresence={absent,present,uncertain}
+acute pulmonary process: haspresence={absent,present,uncertain}
+vertebral deformity: haspresence={absent,present,uncertain}
+acute cardiopulmonary process: haspresence={absent,present,uncertain}
+heart size: haspresence={absent,present,uncertain}
+automatic implantable cardioverter defibrillators: haspresence={absent,present,uncertain}
+cardiac contour: haspresence={absent,present,uncertain}
+interstitial opacity: haspresence={absent,present,uncertain}, locatedat={lung,lung basis}
+atelectatic change: haspresence={absent,present,uncertain}, locatedat={anatomical base,basilar lung,lung}
+pulmonary vascular redistribution: haspresence={absent,present,uncertain}
+osseous abnormality: haspresence={absent,present,uncertain}
+aorta calcification: haspresence={absent,present,uncertain}
+widened mediastinum: haspresence={absent,present,uncertain}
+lung volumes: haspresence={absent,present,uncertain}
+et tube tip: haspresence={absent,present,uncertain}
+lesion: haspresence={absent,present,uncertain}
+acute cardiopulmonary abnormality: haspresence={absent,present,uncertain}

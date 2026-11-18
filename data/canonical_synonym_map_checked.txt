@@ -1,0 +1,2919 @@
+value: abdominal drain (physical object)
+candidates: abdominal drain
+
+value: automatic implantable cardioverter-defibrillators
+candidates: aicd
+
+value: anchor
+candidates: anchor
+
+value: anchor screw
+candidates: Suture Anchors | anchor screw | orthopedic anchor
+
+value: aortic balloon pump
+candidates: Intra-Aortic Balloon Pumping | Intra-aortic balloon pump, device | aortic balloon pump
+
+value: aortic graft
+candidates: aortic graft
+
+value: aortic stent
+candidates: aortic stent
+
+value: aortic valve structure
+candidates: aortic valve
+
+value: aortic valve prosthesis
+candidates: aortic valve prosthesis
+
+value: arthroplasty
+candidates: arthroplasty
+
+value: atrial lead
+candidates: atrial lead
+
+value: avr
+candidates: avr
+
+value: battery pack
+candidates: battery pack
+
+value: biliary drain
+candidates: biliary drain
+
+value: biliary stent devices
+candidates: biliary stent
+
+value: structure of brachiocephalic vein
+candidates: brachiocephalic vein
+
+value: breast prosthesis, internal
+candidates: breast implant | breast prosthesis
+
+value: bronchial stent
+candidates: bronchial stent
+
+value: bullet (shape)
+candidates: bullet
+
+value: cardiac defibrillator present
+candidates: cardiac defibrillator
+
+value: artificial cardiac pacemaker
+candidates: cardiac pacemaker | pacemaker | pacer
+
+value: heart valves
+candidates: cardiac valve
+
+value: carotid artery stent
+candidates: carotid artery stent | carotid stent
+
+value: catheter device
+candidates: catheter
+
+value: central venous catheter, device
+candidates: central line | central venous catheter | central venous line
+
+value: catheterization, central venous
+candidates: central venous access
+
+value: chest tubes
+candidates: chest drain | chest tube
+
+value: clip
+candidates: clip
+
+value: coil device
+candidates: coil
+
+value: coronary artery stent (device)
+candidates: coronary artery stent | coronary stent
+
+value: central venous catheter (cvc) sets
+candidates: cvc
+
+value: defibrillators
+candidates: defibrillator
+
+value: dialysis catheter
+candidates: dialysis catheter
+
+value: dobbhoff tube
+candidates: dobbhoff tube | dobhoff tube | dobhoff type tube | doboff tube
+
+value: double lumen tracheobronchial tube
+candidates: double lumen endobronchial tube
+
+value: drain device
+candidates: drain
+
+value: drainage catheters
+candidates: drainage catheter
+
+value: tube drain
+candidates: drainage tube
+
+value: dual-chamber pacemaker (procedure)
+candidates: dual-chamber pacemaker
+
+value: electrocardiogram lead (device)
+candidates: ecg lead | ekg lead
+
+value: electrode
+candidates: electrode
+
+value: embolization coil, device
+candidates: embolization coil
+
+value: endotracheal tube
+candidates: endotracheal tube
+
+value: epicardial pacing lead
+candidates: epicardial pacing lead
+
+value: epidural catheter
+candidates: epidural catheter
+
+value: esophageal stent
+candidates: esophageal stent
+
+value: esophageal tube
+candidates: esophageal tube
+
+value: external cardiac pacemaker
+candidates: external pacemaker
+
+value: feeding tube
+candidates: feeding tube
+
+value: fiducial markers
+candidates: fiducial marker
+
+value: gastric tube
+candidates: Gastric Tube | g tube | gastric tube
+
+value: gastric band (physical object)
+candidates: gastric band
+
+value: gastrostomy tube
+candidates: gastrostomy tube
+
+value: generator device
+candidates: generator
+
+value: glenohumeral joint
+candidates: glenohumeral joint | shoulder joint
+
+value: guidewire device
+candidates: guidewire
+
+value: diagnostic, therapeutic, and research equipment
+candidates: hardware
+
+value: hemodialysis catheter
+candidates: hemodialysis catheter
+
+value: hickman catheter, device
+candidates: hickman catheter
+
+value: bone structure of humerus
+candidates: humeral | humerus
+
+value: humeral head prosthesis
+candidates: humeral head prosthesis
+
+value: humerus prosthesis
+candidates: humerus prosthesis
+
+value: intra-aortic balloon pumping
+candidates: iabp
+
+value: implantable defibrillator
+candidates: icd | implantable cardioverter defibrillator
+
+value: implants
+candidates: implant
+
+value: implantable device
+candidates: implantable device
+
+value: indwelling catheter
+candidates: indwelling catheter
+
+value: vena cava filters
+candidates: inferior vena cava filter | vena cava filter
+
+value: intra-aortic balloon pump, device
+candidates: intra-aortic balloon pump | intraaortic balloon pump
+
+value: intravenous catheters
+candidates: intravenous catheter | venous catheter
+
+value: introducer
+candidates: introducer
+
+value: jejunostomy tube
+candidates: jejunostomy tube
+
+value: lead
+candidates: lead
+
+value: cardiac pacemaker lead
+candidates: lead pacemaker | pacemaker lead
+
+value: line specimen
+candidates: line
+
+value: loose body
+candidates: loose body
+
+value: lymph nodes
+candidates: lymph node
+
+value: heart-valve, mechanical
+candidates: mechanical heart valve
+
+value: median sternotomy
+candidates: median sternotomy
+
+value: mediastinal drain
+candidates: mediastinal drain
+
+value: mediastinal tube
+candidates: mediastinal tube
+
+value: structure of anulus fibrosus of mitral orifice
+candidates: mitral annulus | mitral ring | mitral valve annulus
+
+value: mitral valve
+candidates: mitral valve
+
+value: mitral valve prosthesis
+candidates: mitral valve prosthesis | prosthetic mitral valve
+
+value: monitoring - action
+candidates: monitoring
+
+value: monitoring device
+candidates: monitoring device
+
+value: nasoenteral tube
+candidates: nasoenteric tube
+
+value: nasogastric feeding tube
+candidates: nasogastric feeding tube
+
+value: nasogastric tube
+candidates: Nasogastric tube | nasogastric tube | ng tube | ng_tube | ngt
+
+value: nephrostomy tube
+candidates: nephrostomy tube
+
+value: orogastric tube
+candidates: og tube | oro gastric tube | orogastric tube
+
+value: orthopedic screw
+candidates: orthopedic screw
+
+value: defibrillator/pacemakers
+candidates: pacemaker defibrillator
+
+value: pacing up and down
+candidates: pacing
+
+value: packing material
+candidates: pack material
+
+value: permanent pacemaker
+candidates: permanent pacemaker
+
+value: peripherally inserted central catheter (physical object)
+candidates: pic line | picc | picc line
+
+value: pigtail catheters
+candidates: pigtail catheter
+
+value: pigtail drain
+candidates: pigtail drain
+
+value: pleural catheter
+candidates: pleural catheter | pleural drain
+
+value: pleural fluid
+candidates: pleural fluid
+
+value: thoracostomy tube
+candidates: pleural tube
+
+value: implanted port access device
+candidates: port
+
+value: port-a-cath
+candidates: port a cath | port-a-cath | portacath
+
+value: port catheters
+candidates: port catheter
+
+value: heart valve prosthesis
+candidates: prosthetic heart valve
+
+value: prosthetic valve
+candidates: prosthetic valve
+
+value: percutaneous transhepatic cholangiodrainage
+candidates: ptbd
+
+value: pulmonary artery flotation catheter
+candidates: pulmonary artery catheter | swan ganz catheter | swan-ganz catheter
+
+value: nodule of lung
+candidates: lung nodule | pulmonary nodule
+
+value: rib fractures
+candidates: rib fracture
+
+value: rod device
+candidates: rod
+
+value: shoulder
+candidates: shoulder
+
+value: arthroplasty of the shoulder (procedure)
+candidates: shoulder arthroplasty
+
+value: shoulder prostheses (device)
+candidates: shoulder prosthesis
+
+value: prosthetic arthroplasty of shoulder
+candidates: shoulder replacement
+
+value: shunt device
+candidates: shunt
+
+value: shunt catheter
+candidates: shunt catheter
+
+value: injection of silicone
+candidates: silicone injection
+
+value: single chamber pacemaker (device)
+candidates: single-chamber pacemaker
+
+value: spinal catheter
+candidates: spinal catheter
+
+value: spinal fixation device
+candidates: spinal fixation device | spine fixation hardware | vertebral fixation device
+
+value: stent, device
+candidates: stent
+
+value: sternotomy (procedure)
+candidates: sternotomy
+
+value: stomach
+candidates: stomach
+
+value: structure
+candidates: structure
+
+value: subclavian catheter
+candidates: subclavian catheter
+
+value: subclavian central venous line
+candidates: subclavian central line | subclavian central venous line
+
+value: support, device
+candidates: support device
+
+value: surgical clips
+candidates: surgical clip
+
+value: surgical drains
+candidates: surgical drain
+
+value: surgical fixation devices
+candidates: surgical fixation device
+
+value: surgical stent
+candidates: surgical stent
+
+value: surgical sutures
+candidates: suture | suture material
+
+value: suture anchors
+candidates: suture anchor
+
+value: temperature probe device
+candidates: temperature probe
+
+value: thoracentesis
+candidates: thoracentesis
+
+value: insertion of pleural tube drain
+candidates: thoracostomy tube
+
+value: tip
+candidates: tip
+
+value: tracheal stent
+candidates: tracheal stent
+
+value: tracheal tube
+candidates: tracheal tube
+
+value: tracheostomy device
+candidates: tracheostomy
+
+value: tracheostomy tube
+candidates: tracheostomy tube
+
+value: biomedical tube device
+candidates: tube
+
+value: tubing
+candidates: tubing
+
+value: ureteral catheters
+candidates: ureteral catheter
+
+value: medical valve
+candidates: valve
+
+value: valve replacement
+candidates: valve replacement
+
+value: vascular calcification
+candidates: vascular calcification
+
+value: vascular catheters
+candidates: vascular catheter
+
+value: intravascular line
+candidates: vascular line
+
+value: vascular stent
+candidates: vascular stent
+
+value: artificial ventricle
+candidates: ventricular assist device
+
+value: ventricular lead
+candidates: ventricular lead
+
+value: ventriculoperitoneal catheter
+candidates: ventriculoperitoneal catheter | ventriculoperitoneal shunt | vp shunt
+
+value: vertebroplasty
+candidates: vertebroplastie | vertebroplasty
+
+value: wire device
+candidates: wire
+
+value: closure by wire
+candidates: wiring
+
+value: abdominal aorta structure
+candidates: abdominal aorta
+
+value: abdominal quadrant
+candidates: abdominal quadrant
+
+value: abdominal wall structure
+candidates: abdominal wall
+
+value: acromioclavicular joint
+candidates: Acromioclavicular joint structure | ac joint
+
+value: acromioclavicular joint structure
+candidates: acromioclavicular joint
+
+value: airway structure
+candidates: airway
+
+value: anterior axillary
+candidates: anterior axillary
+
+value: anterior chest wall structure
+candidates: anterior chest
+
+value: anterior mediastinum
+candidates: anterior mediastinum
+
+value: aorta
+candidates: aorta
+
+value: aortic arch structure
+candidates: aortic arch
+
+value: aortic root
+candidates: aortic root
+
+value: aortic valve area
+candidates: aortic valve area
+
+value: aortopulmonary window
+candidates: aortopulmonary window
+
+value: apex
+candidates: apex
+
+value: apical pleura
+candidates: apical pleura
+
+value: arm
+candidates: arm
+
+value: heart atrium
+candidates: atrium | atrium of heart
+
+value: axilla
+candidates: axilla | axillary fossa | axillary region
+
+value: structure of axillary vein
+candidates: axillary vein
+
+value: axillary vessel
+candidates: axillary vessel
+
+value: structure of azygous vein
+candidates: azygos vein | azygous vein
+
+value: back
+candidates: back
+
+value: basal
+candidates: basal
+
+value: basal ganglia
+candidates: basal ganglion
+
+value: anatomical base
+candidates: base
+
+value: basilar
+candidates: basilar
+
+value: base of prostate
+candidates: basis
+
+value: biventricular
+candidates: biventricular
+
+value: whole body
+candidates: body
+
+value: skeletal bone
+candidates: bone
+
+value: intestines
+candidates: bowel
+
+value: breast
+candidates: breast
+
+value: breast tissue
+candidates: breast tissue
+
+value: bronchial system
+candidates: bronchial system
+
+value: bronchial tree
+candidates: bronchial tree
+
+value: bronchus
+candidates: bronchus
+
+value: calf
+candidates: calf
+
+value: structure of apex of heart
+candidates: cardiac apex | heart apex
+
+value: cardiac border
+candidates: cardiac border | heart border
+
+value: cardiac shadow viewed radiologically
+candidates: cardiac silhouette
+
+value: cardiophrenic sulcus
+candidates: cardiophrenic angle | cardiophrenic sulcus
+
+value: cardiopulmonary system
+candidates: cardiopulmonary system
+
+value: structure of carina
+candidates: carina
+
+value: carotid arteries
+candidates: carotid
+
+value: cervical region (surface region of back)
+candidates: cervical region
+
+value: cervical spine
+candidates: cervical spine
+
+value: structure of body of cervical vertebra
+candidates: cervical vertebral body
+
+value: spine cervicothoracic junction
+candidates: cervicothoracic junction
+
+value: chest
+candidates: chest | thoracic | thorax
+
+value: chest wall structure
+candidates: chest wall
+
+value: bone structure of clavicle
+candidates: clavicle | clavicule
+
+value: colon structure (body structure)
+candidates: colon
+
+value: coronary artery
+candidates: coronary artery
+
+value: coronary sinus structure
+candidates: coronary sinus | sinus coronary
+
+value: coronary veins
+candidates: coronary vein
+
+value: coronary vessels
+candidates: coronary vessel
+
+value: structure of costal cartilage
+candidates: costal cartilage
+
+value: costophrenic angle
+candidates: costophrenic angle
+
+value: costophrenic sulcus
+candidates: costophrenic sinus | costophrenic sulcus
+
+value: descending aorta
+candidates: descending aorta
+
+value: descending thoracic aorta
+candidates: descending thoracic aorta
+
+value: respiratory diaphragm
+candidates: diaphragm
+
+value: thoracic region (surface region of back)
+candidates: dorsal region
+
+value: duodenum
+candidates: duodenum
+
+value: epigastrium
+candidates: epigastric region
+
+value: esophagogastric junction
+candidates: esophagogastric junction | gastroesophageal junction
+
+value: esophagus
+candidates: esophagus
+
+value: limb structure
+candidates: extremity
+
+value: bone structure of first rib
+candidates: first rib
+
+value: fissure
+candidates: fissure
+
+value: gastric fundus
+candidates: fundus of stomach | gastric fundus | stomach fundus
+
+value: gallbladder
+candidates: gallbladder
+
+value: structure of gallbladder fossa of liver
+candidates: gallbladder fossa
+
+value: body of stomach
+candidates: gastric body | stomach body
+
+value: gastrointestinal tract structure
+candidates: gastrointestinal tract
+
+value: gastroesophageal junction
+candidates: Esophagogastric Junction | ge junction
+
+value: glenoid cavity region of scapula
+candidates: glenoid
+
+value: heart
+candidates: cardiac structure | heart
+
+value: hemidiaphragm
+candidates: Structure of hemidiaphragm | hemi-diaphragm
+
+value: structure of hemidiaphragm
+candidates: hemidiaphragm
+
+value: hemithoracic structure
+candidates: hemithorax
+
+value: hiatal hernia
+candidates: hiatal hernia | hiatus hernia
+
+value: hilar
+candidates: hilar
+
+value: hilum
+candidates: hilum
+
+value: structure of head of humerus
+candidates: humeral head
+
+value: hypopharynx
+candidates: hypopharynx
+
+value: internal jugular vein structure
+candidates: internal jugular vein
+
+value: interstitium
+candidates: interstitium
+
+value: structure of intervertebral space
+candidates: intervertebral disc space
+
+value: cranial cavity structure
+candidates: intracranial space
+
+value: l2
+candidates: l2
+
+value: anterior descending branch of left coronary artery
+candidates: lad
+
+value: left sided
+candidates: left-sided
+
+value: lingula of left lung
+candidates: lingula
+
+value: liver
+candidates: liver
+
+value: lobe
+candidates: lobe
+
+value: lumbar spine structure
+candidates: lumbar spine
+
+value: structure of body of lumbar vertebra
+candidates: lumbar vertebral body
+
+value: lung
+candidates: lung | lung structure | pulmonary
+
+value: structure of apex of lung
+candidates: lung apex
+
+value: basal segment of lung
+candidates: lung base
+
+value: bilateral lungs
+candidates: lung bilateral
+
+value: lung field
+candidates: lung field
+
+value: structure of lobe of lung
+candidates: lung lobe
+
+value: structure of parenchyma of lung
+candidates: lung parenchyma
+
+value: main pulmonary artery
+candidates: main pulmonary artery
+
+value: major fissure
+candidates: major fissure
+
+value: mediastinum
+candidates: mediastinal | mediastinal structure | mediastinum
+
+value: mediastinal space
+candidates: mediastinal space
+
+value: neck
+candidates: neck
+
+value: oropharyngeal
+candidates: oropharynx
+
+value: para-aortic region
+candidates: para-aortic region
+
+value: paratracheal
+candidates: paratracheal
+
+value: paratracheal region
+candidates: paratracheal region
+
+value: parenchyma
+candidates: parenchyma
+
+value: patients
+candidates: patient
+
+value: pectoral
+candidates: pectoral
+
+value: pectoral region structure
+candidates: pectoral region
+
+value: pericardial sac structure
+candidates: pericardium
+
+value: perihilar
+candidates: perihilar | perihilar area | perihilar region
+
+value: peritoneum
+candidates: peritoneum
+
+value: pharyngeal structure
+candidates: pharynx
+
+value: pleura
+candidates: pleura
+
+value: pleural cavity
+candidates: pleural cavity | pleural space
+
+value: x-ray of chest: pleural effusion
+candidates: pleural effusion | pleural_effusion
+
+value: posterior chest wall
+candidates: posterior chest | posterior chest wall
+
+value: posterior rib
+candidates: posterior rib
+
+value: pulmonary artery structure
+candidates: pulmonary artery
+
+value: structure of hilum of lung
+candidates: pulmonary hilum
+
+value: vasculature of lung
+candidates: pulmonary vasculature
+
+value: pyloric region
+candidates: pyloric region
+
+value: pylorus
+candidates: pylorus
+
+value: quadrant
+candidates: quadrant
+
+value: regional
+candidates: region
+
+value: retroperitoneal space
+candidates: retroperitoneum
+
+value: bone structure of rib
+candidates: rib
+
+value: rib cage
+candidates: rib cage | ribcage
+
+value: bone structure of scapula
+candidates: scapula
+
+value: bone structure of seventh rib
+candidates: seventh rib
+
+value: pectoral girdle structure
+candidates: shoulder girdle
+
+value: side
+candidates: side
+
+value: skin
+candidates: skin
+
+value: intestines, small
+candidates: small bowel
+
+value: soft tissue
+candidates: soft tissue
+
+value: vertebral column
+candidates: spine
+
+value: spleen
+candidates: spleen
+
+value: left colic flexure
+candidates: splenic flexure
+
+value: sternoclavicular joint structure
+candidates: sternoclavicular joint
+
+value: sternum
+candidates: sternum
+
+value: subclavicular approach
+candidates: subclavian
+
+value: structure of subclavian artery
+candidates: subclavian artery
+
+value: structure of subclavian vein
+candidates: subclavian vein
+
+value: subcutaneous tissue
+candidates: subcutaneous tissue
+
+value: superior mediastinum
+candidates: superior mediastinum
+
+value: superior vena cava structure
+candidates: superior vena cava
+
+value: supraclavicular approach
+candidates: supraclavicular
+
+value: region supraclavicular
+candidates: supraclavicular region
+
+value: slow vital capacity
+candidates: svc
+
+value: thoracic spine region
+candidates: Thoracic spine structure | t-spine
+
+value: bone structure of third rib
+candidates: third rib
+
+value: thoracic aorta
+candidates: thoracic aorta
+
+value: structure of thoracic inlet
+candidates: thoracic inlet
+
+value: thoracic spine structure
+candidates: thoracic spine
+
+value: bone structure of thoracic vertebra
+candidates: thoracic vertebra
+
+value: structure of body of thoracic vertebra
+candidates: thoracic vertebral body
+
+value: thoracolumbar junction
+candidates: thoracolumbar junction
+
+value: thoracolumbar vertebral column
+candidates: thoracolumbar spine
+
+value: thyroid gland
+candidates: thyroid | thyroid gland
+
+value: trachea
+candidates: trachea | tracheal
+
+value: tracheobronchial structure
+candidates: tracheobronchial tree
+
+value: tricuspid valve structure
+candidates: tricuspid valve
+
+value: vascular pedicle
+candidates: vascular pedicle
+
+value: blood vessel
+candidates: vascular structure | vessel
+
+value: vasculature
+candidates: vasculature
+
+value: veins
+candidates: vein
+
+value: vena caval structure
+candidates: vena cava
+
+value: heart ventricle
+candidates: ventricle
+
+value: outflow part of ventricle
+candidates: ventricle outflow tract | ventricular outflow tract
+
+value: bone structure of spine
+candidates: vertebra
+
+value: body of vertebra
+candidates: vertebral body
+
+value: distension of abdomen (finding)
+candidates: abdominal distension | abdominal distention
+
+value: abdomen
+candidates: abdominal structure
+
+value: operation on abdominal region
+candidates: abdominal surgery
+
+value: abnormality
+candidates: abnormality
+
+value: abscess
+candidates: abscess
+
+value: achalasia
+candidates: achalasia
+
+value: acuity
+candidates: acuity
+
+value: acute disease
+candidates: acute disease
+
+value: acute pneumonia
+candidates: acute pneumonia
+
+value: adenocarcinoma
+candidates: adenocarcinoma
+
+value: lymphadenopathy
+candidates: adenopathy
+
+value: aeration
+candidates: aeration
+
+value: air
+candidates: air
+
+value: air bronchogram on radiograph (finding)
+candidates: air bronchogram
+
+value: air bubble
+candidates: air bubble
+
+value: air fluid level (finding)
+candidates: air fluid level | air-fluid level
+
+value: airspace
+candidates: airspace
+
+value: lung consolidation
+candidates: airspace opacification | consolidation lung | lung consolidation | pulmonary consolidation
+
+value: airway compromise
+candidates: airway compromise
+
+value: artificial airways
+candidates: airway device
+
+value: airway disease
+candidates: airway disease
+
+value: alveolar edema
+candidates: alveolar edema
+
+value: anasarca
+candidates: anasarca
+
+value: aneurysm
+candidates: aneurysm
+
+value: dilatation of aorta
+candidates: aorta ectasia | aortic dilatation | aortic dilation | aortic ectasia
+
+value: tortuous aorta
+candidates: aorta tortuous | tortuous aorta
+
+value: aortic aneurysm
+candidates: aortic aneurysm
+
+value: aortic annulus calcification
+candidates: aortic annulus calcification
+
+value: aneurysm, aortic arch
+candidates: aortic arch aneurysm
+
+value: aortic arch calcification
+candidates: aortic arch calcification
+
+value: atherosclerosis of aorta
+candidates: aortic atherosclerosis
+
+value: calcification of the aorta
+candidates: aortic calcification
+
+value: aortic diseases
+candidates: aortic disease
+
+value: dissection of aorta
+candidates: aortic dissection
+
+value: aortic elongation
+candidates: aortic elongation
+
+value: aortic injury
+candidates: aortic injury
+
+value: aortic valve stenosis
+candidates: aortic stenosis
+
+value: aortic tortuosity
+candidates: aortic tortuosity
+
+value: aortic valve calcification
+candidates: aortic valve calcification
+
+value: apical pulmonary opacity
+candidates: apical cap | apical pleural thickening
+
+value: periapical granuloma
+candidates: apical granuloma
+
+value: architectural distortion
+candidates: architectural distortion
+
+value: arterial calcification
+candidates: arterial calcification
+
+value: morphologic artifact
+candidates: artifact
+
+value: physical object
+candidates: artifact | object
+
+value: asbestosis
+candidates: asbestosis
+
+value: ascites
+candidates: ascite
+
+value: aspiration into respiratory tract
+candidates: aspiration
+
+value: aspiration pneumonia
+candidates: aspiration pneumonia
+
+value: atelectasis
+candidates: atelectase | atelectasis | lung collapse | pulmonary collapse
+
+value: atrial dilatation
+candidates: atrial dilation
+
+value: atrial enlargement
+candidates: atrial enlargement
+
+value: excision of axillary lymph nodes group
+candidates: axillary dissection
+
+value: azygos fissure
+candidates: azygos fissure
+
+value: azygos lobe of lung
+candidates: azygos lobe
+
+value: barium
+candidates: barium
+
+value: basilar atelectasis
+candidates: basilar atelectasis
+
+value: biliary drainage (procedure)
+candidates: biliary drainage
+
+value: hemorrhage
+candidates: bleed | hemorrhage
+
+value: blunted
+candidates: blunt
+
+value: congenital hernia of foramen of bochdalek
+candidates: bochdalek hernia
+
+value: bone demineralization, pathologic
+candidates: bone demineralization
+
+value: bone density
+candidates: bone density
+
+value: bone destruction
+candidates: bone destruction
+
+value: bone finding
+candidates: bone finding
+
+value: bone integrity
+candidates: bone integrity
+
+value: bone island
+candidates: bone island | enostosis
+
+value: bone lesion
+candidates: bone lesion
+
+value: bone sclerosis
+candidates: bone sclerosis
+
+value: bony deformity
+candidates: bony deformity
+
+value: bony destruction
+candidates: bony destruction
+
+value: metastatic malignant neoplasm to bone
+candidates: bony metastasis | osseous metastasis
+
+value: distended bowel
+candidates: bowel distention
+
+value: intestinal obstruction
+candidates: bowel obstruction
+
+value: anisomastia
+candidates: breast asymmetry
+
+value: breast changes
+candidates: breast change
+
+value: bronchial cuffing
+candidates: bronchial cuffing
+
+value: dilation of bronchus
+candidates: bronchial dilation
+
+value: bronchial wall thickening
+candidates: bronchial wall thickening
+
+value: bronchiectasis
+candidates: bronchiectasis
+
+value: bronchiolectasis
+candidates: bronchiolectasis
+
+value: bronchiolitis
+candidates: bronchiolitis
+
+value: bronchitis
+candidates: bronchitis
+
+value: bronchopneumonia
+candidates: bronchopneumonia
+
+value: bronchospasm
+candidates: bronchospasm
+
+value: bulla of lung
+candidates: bullae
+
+value: bullet fragment
+candidates: bullet fragment
+
+value: coronary artery bypass surgery
+candidates: cabg
+
+value: calcification
+candidates: calcification
+
+value: congenital heart defects
+candidates: cardiac abnormality | heart abnormality
+
+value: heart decompensation
+candidates: cardiac decompensation
+
+value: cardiomegaly
+candidates: cardiac enlargement | cardiomegaly
+
+value: heart failure
+candidates: cardiac failure | congestive failure | heart failure
+
+value: cardiac status
+candidates: cardiac status
+
+value: acute cardiac pulmonary edema
+candidates: cardiogenic pulmonary edema
+
+value: cor pulmonale
+candidates: cardiopulmonary disease
+
+value: cardiovascular abnormalities
+candidates: cardiovascular abnormality
+
+value: endovascular coil
+candidates: Coil Device | Embolization coil, device | catheter coil
+
+value: catheter rupture
+candidates: catheter rupture
+
+value: catheter tip
+candidates: catheter tip
+
+value: cavitation
+candidates: cavitation | cavity
+
+value: cementoplasty
+candidates: cementoplasty
+
+value: central venous pressure
+candidates: central venous pressure
+
+value: fused cervical vertebrae
+candidates: cervical spine fusion
+
+value: changed status
+candidates: change
+
+value: chest deformity
+candidates: chest deformity
+
+value: examination of chest
+candidates: chest examination
+
+value: chest heaviness
+candidates: chest heaviness
+
+value: chest radiograph
+candidates: chest radiograph
+
+value: deformity of chest wall
+candidates: chest wall deformity
+
+value: chest wall haematoma
+candidates: chest wall hematoma
+
+value: mass of chest wall
+candidates: chest wall mass
+
+value: congestive heart failure
+candidates: chf | congestive heart failure
+
+value: cholecystectomy procedure
+candidates: cholecystectomy
+
+value: chronic heart failure
+candidates: chronic heart failure
+
+value: chronic interstitial lung disease
+candidates: chronic interstitial lung disease
+
+value: chronic lung disease
+candidates: chronic lung disease
+
+value: chronic obstructive airway disease
+candidates: chronic obstructive airway disease | chronic obstructive lung disease | chronic obstructive pulmonary disease | copd
+
+value: chylothorax
+candidates: chylothorax
+
+value: cirrhosis
+candidates: cirrhosis
+
+value: clarity
+candidates: clarity
+
+value: fracture of clavicle
+candidates: clavicle fracture | clavicular fracture
+
+value: clear
+candidates: clear
+
+value: clip artifact
+candidates: clip artifact
+
+value: collapse (finding)
+candidates: collapse
+
+value: colon distension
+candidates: colon distension | colon distention
+
+value: interposition procedure of colon
+candidates: colon interposition | colonic interposition
+
+value: colonic loop
+candidates: colonic loop
+
+value: fractures, comminuted
+candidates: comminuted fracture
+
+value: complication
+candidates: complication
+
+value: compression fracture
+candidates: compression fracture
+
+value: compressive atelectasis
+candidates: compressive atelectasis
+
+value: congestion
+candidates: congestion
+
+value: consolidation
+candidates: consolidation
+
+value: contusions
+candidates: contusion
+
+value: calcification of coronary artery
+candidates: coronary artery calcification
+
+value: coronary artery calcification
+candidates: Calcification of coronary artery | coronary calcification
+
+value: coughing
+candidates: cough
+
+value: course
+candidates: course
+
+value: deep sulcus sign
+candidates: deep sulcus sign
+
+value: deformity
+candidates: deformity
+
+value: abnormal degeneration
+candidates: degenerative change
+
+value: degenerative disorder
+candidates: degenerative disease
+
+value: decalcification
+candidates: demineralization
+
+value: density
+candidates: density
+
+value: devices
+candidates: device
+
+value: dextroscoliosis
+candidates: dextroscoliosis
+
+value: diaphragmatic eventration
+candidates: diaphragm eventration | diaphragmatic eventration
+
+value: diaphragm flattened
+candidates: diaphragm flattening | flattened diaphragm
+
+value: diaphragmatic calcification
+candidates: diaphragmatic calcification
+
+value: dilated
+candidates: dilatation
+
+value: narrowing of intervertebral disc space
+candidates: disc space narrowing
+
+value: disease
+candidates: disease
+
+value: hyperostosis, diffuse idiopathic skeletal
+candidates: dish
+
+value: dislocations
+candidates: dislocation
+
+value: fracture with displacement
+candidates: displaced fracture
+
+value: diverticulosis
+candidates: diverticulosis
+
+value: hematocrit decreased
+candidates: drop in hematocrit
+
+value: dyspnea
+candidates: dyspnea | shortness of breath
+
+value: edema
+candidates: edema | interstitial edema
+
+value: effusion
+candidates: effusion | free fluid
+
+value: hemidiaphragm elevation
+candidates: elevated hemidiaphragm | hemidiaphragm elevation
+
+value: pulmonary emphysema
+candidates: emphysema | pulmonary emphysema
+
+value: emphysematous change
+candidates: emphysematous change
+
+value: empyema
+candidates: empyema
+
+value: endobronchial lesion
+candidates: endobronchial lesion
+
+value: endocarditis
+candidates: endocarditis
+
+value: epidural catheter tip
+candidates: epidural catheter tip
+
+value: esophageal balloon
+candidates: esophageal balloon
+
+value: dilatation of esophagus (disorder)
+candidates: esophageal dilatation | esophageal dilation
+
+value: eventration
+candidates: eventration
+
+value: tracheal extubation
+candidates: extubation
+
+value: failure
+candidates: failure
+
+value: failure to thrive
+candidates: failure to thrive
+
+value: fat pad
+candidates: fat pad
+
+value: fever
+candidates: fever
+
+value: fibrosis
+candidates: fibrosis
+
+value: fibrothorax
+candidates: fibrothorax
+
+value: fibrotic lung disease
+candidates: fibrotic lung disease
+
+value: fiducial
+candidates: fiducial
+
+value: flash pulmonary oedema
+candidates: flash pulmonary edema
+
+value: fluid - substance
+candidates: fluid
+
+value: accumulation of fluid
+candidates: fluid accumulation
+
+value: hypervolemia (finding)
+candidates: fluid overload | volume overload
+
+value: focus
+candidates: focus
+
+value: food product
+candidates: food product
+
+value: foreign bodies
+candidates: foreign body
+
+value: fracture
+candidates: fracture
+
+value: fullness
+candidates: fullness
+
+value: fused structure
+candidates: fusion
+
+value: biliary calculi
+candidates: gallstone
+
+value: gases
+candidates: gas
+
+value: gas in stomach
+candidates: gas in stomach
+
+value: gastric balloon
+candidates: gastric bubble
+
+value: malignant neoplasm of stomach
+candidates: gastric cancer
+
+value: gastric dilatation
+candidates: gastric dilatation | gastric dilation | stomach dilatation
+
+value: gastric distention
+candidates: gastric distention | stomach distension | stomach distention
+
+value: gastrojejunostomy
+candidates: gastrojejunostomy
+
+value: glenohumeral osteoarthritis
+candidates: glenohumeral osteoarthritis
+
+value: granuloma
+candidates: granuloma
+
+value: granulomatous disorder
+candidates: granulomatous disease
+
+value: ground glass opacity
+candidates: ground glass opacity | ground-glass opacification
+
+value: ground-glass opacity
+candidates: Ground glass opacity | ground-glass opacity
+
+value: heart size
+candidates: cardiac size | heart size | heart_size
+
+value: heart size normal
+candidates: heart size normal | normal heart size
+
+value: hematoma
+candidates: hematoma
+
+value: hemidiaphragm eventration
+candidates: hemidiaphragm eventration
+
+value: hemithorax opacification
+candidates: hemithorax opacification
+
+value: hemothorax
+candidates: hemothorax
+
+value: repair of paraesophageal diaphragmatic hernia
+candidates: hiatal hernia repair
+
+value: hilar lymphadenopathy
+candidates: hilar adenopathy | hilar lymph node enlargement | hilar lymphadenopathy
+
+value: hilar calcification
+candidates: hilar calcification
+
+value: hilar change
+candidates: hilar change
+
+value: hilar density
+candidates: hilar density
+
+value: hilar enlargement
+candidates: hilar enlargement
+
+value: hilar lymph node
+candidates: hilar lymph node
+
+value: hilar mass
+candidates: hilar mass
+
+value: honeycomb appearance
+candidates: honeycombing
+
+value: humeral fractures
+candidates: humeral fracture | humerus fracture
+
+value: hydronephrosis
+candidates: hydronephrosis
+
+value: hydropneumothorax
+candidates: hydropneumothorax
+
+value: hyperdistention
+candidates: hyperexpansion | hyperinflation
+
+value: hypoxia
+candidates: hypoxia
+
+value: infection
+candidates: infection
+
+value: communicable diseases
+candidates: infectious disease
+
+value: infectious lung disorder
+candidates: infectious lung disease | lung infection | pulmonary infection
+
+value: infectious process
+candidates: infectious process
+
+value: infiltration
+candidates: infiltrate
+
+value: traumatic and/or non-traumatic injury
+candidates: injury
+
+value: inspiration (function)
+candidates: inspiration
+
+value: interlobular septal thickening
+candidates: interlobular septal thickening
+
+value: internal mammary node
+candidates: internal mammary node
+
+value: interstitial disease
+candidates: interstitial disease
+
+value: interstitial fluid
+candidates: interstitial fluid
+
+value: interstitial lung abnormality
+candidates: interstitial lung abnormality
+
+value: lung diseases, interstitial
+candidates: interstitial lung disease | interstitial pulmonary disease
+
+value: interstitial lung edema
+candidates: interstitial lung edema
+
+value: abnormal pulmonary interstitial pattern
+candidates: interstitial pattern
+
+value: pulmonary edema interstitial
+candidates: interstitial pulmonary edema
+
+value: interstitial thickening
+candidates: interstitial thickening
+
+value: intervertebral disc structure
+candidates: intervertebral disc
+
+value: thoracic lymphadenopathy
+candidates: intrathoracic lymphadenopathy
+
+value: intubation (procedure)
+candidates: intubation
+
+value: juxtaphrenic peak sign
+candidates: juxtaphrenic peak sign
+
+value: kyphoplasty
+candidates: kyphoplasty
+
+value: kyphoscoliosis deformity of spine
+candidates: kyphoscoliosis
+
+value: kyphosis deformity of spine
+candidates: kyphosis
+
+value: left-sided pleural effusion
+candidates: left-sided pleural effusion
+
+value: lesion
+candidates: lesion
+
+value: calcification of ligament
+candidates: ligament calcification
+
+value: hepatic granuloma
+candidates: liver granuloma
+
+value: lobectomy
+candidates: lobectomy
+
+value: loculated effusion
+candidates: loculated effusion
+
+value: deformity of lumbar spine
+candidates: lumbar spine deformity
+
+value: lung base atelectasis
+candidates: lung base atelectasis
+
+value: biopsy of lung
+candidates: lung biopsy
+
+value: pulmonary ossification
+candidates: lung calcification
+
+value: malignant neoplasm of lung
+candidates: lung cancer | lung malignancy
+
+value: lung cavity
+candidates: lung cavity
+
+value: pulmonary congestion
+candidates: lung congestion | pulmonary congestion
+
+value: contusion of lung
+candidates: lung contusion | pulmonary contusion
+
+value: lung cyst
+candidates: lung cyst
+
+value: lung density
+candidates: lung density
+
+value: lung diseases
+candidates: lung disease | pulmonary disease | pulmonary disorder
+
+value: pulmonary edema
+candidates: lung edema | pulmonary edema
+
+value: pulmonary fibrosis
+candidates: lung fibrosis | pulmonary fibrosis | pulmonary scarring
+
+value: lung finding
+candidates: lung finding
+
+value: pulmonary granuloma
+candidates: lung granuloma
+
+value: lung hyperinflation
+candidates: lung hyperinflation | lung overinflation | pulmonary hyperinflation
+
+value: lung hypoinflation
+candidates: lung hypoinflation
+
+value: pulmonary infiltrate
+candidates: lung infiltrate | pulmonary infiltrate | pulmonary infiltration
+
+value: lesion of lung
+candidates: lung lesion
+
+value: lung mass
+candidates: lung mass | pulmonary mass
+
+value: lung neoplasms
+candidates: lung neoplasm
+
+value: lung opacification
+candidates: lung opacification
+
+value: lung opacity
+candidates: lung opacity
+
+value: lung excision
+candidates: lung resection
+
+value: lung scarring
+candidates: lung scarring
+
+value: shadow of lung
+candidates: lung shadow
+
+value: assisted breathing
+candidates: lung ventilation
+
+value: lung volumes
+candidates: lung volume
+
+value: lung zone
+candidates: lung zone
+
+value: calcified lymph nodes
+candidates: lymph node calcification
+
+value: swollen lymph node
+candidates: lymph node enlargement | lymphadenopathy
+
+value: lytic lesion
+candidates: lytic bone lesion
+
+value: malaise
+candidates: malaise
+
+value: malignant neoplasms
+candidates: malignancy
+
+value: massive
+candidates: marking
+
+value: mass of body structure
+candidates: mass | masse
+
+value: mass effect
+candidates: mass effect
+
+value: mass lesion
+candidates: mass lesion
+
+value: materials
+candidates: material
+
+value: content of mediastinum
+candidates: mediastinal content
+
+value: mediastinal density
+candidates: mediastinal density
+
+value: mediastinal emphysema
+candidates: mediastinal emphysema | pneumomediastinum
+
+value: hematomediastinum
+candidates: mediastinal hematoma
+
+value: mediastinal lipomatosis
+candidates: mediastinal lipomatosis
+
+value: mediastinal lymph node group
+candidates: mediastinal lymph node | mediastinal node
+
+value: mediastinal lymphadenopathy
+candidates: mediastinal lymphadenopathy
+
+value: mediastinal mass
+candidates: mediastinal mass | mediastinal masse
+
+value: mediastinal shift
+candidates: mediastinal shift
+
+value: structure of mediastinal vein
+candidates: mediastinal vein
+
+value: widened mediastinum
+candidates: mediastinal widening | mediastinum widening
+
+value: mediastinitis
+candidates: mediastinitis
+
+value: metastasis
+candidates: metastasis
+
+value: metastatic lesion
+candidates: metastatic disease | metastatic lesion
+
+value: micronodular pattern
+candidates: micronodular pattern
+
+value: micronodule
+candidates: micronodule
+
+value: mitral annulus calcification
+candidates: mitral annulus calcification
+
+value: calcification of mitral valve
+candidates: mitral valve calcification
+
+value: mitral valve clip
+candidates: mitral valve clip
+
+value: diseases of mitral valve
+candidates: mitral valve disease
+
+value: monitor device
+candidates: monitor device
+
+value: congenital hernia of foramen of morgagni
+candidates: morgagni hernia
+
+value: impaired mobility
+candidates: motion limitation
+
+value: mucus retention
+candidates: mucoid impaction
+
+value: mucous plugging
+candidates: mucous plugging
+
+value: no status change
+candidates: no change
+
+value: anatomic node
+candidates: node
+
+value: nodularity
+candidates: nodularity
+
+value: nodule
+candidates: nodule
+
+value: normal limits
+candidates: normal limit
+
+value: obstruction
+candidates: obstruction
+
+value: opacification
+candidates: opacification
+
+value: abnormally opaque structure (morphologic abnormality)
+candidates: opacity
+
+value: opaque foreign body
+candidates: opaque foreign body
+
+value: opportunistic infections
+candidates: opportunistic infection
+
+value: oral contrast
+candidates: oral contrast
+
+value: orthopedic equipment
+candidates: orthopedic device
+
+value: osteogenesis
+candidates: ossification
+
+value: degenerative polyarthritis
+candidates: osteoarthritis
+
+value: osteopenia
+candidates: osteopenia
+
+value: osteophyte
+candidates: osteophyte | osteophytosis
+
+value: osteophyte formation
+candidates: osteophyte formation
+
+value: other finding
+candidates: other finding
+
+value: overall status
+candidates: overall status
+
+value: overhydration
+candidates: overhydration
+
+value: parenchymal consolidation
+candidates: parenchymal consolidation
+
+value: parenchymal distortion
+candidates: parenchymal distortion
+
+value: parenchymal opacification
+candidates: parenchymal opacification
+
+value: particle
+candidates: particle
+
+value: patterns
+candidates: pattern
+
+value: pectus carinatum
+candidates: pectus carinatum
+
+value: abnormal sternum morphology
+candidates: pectus deformity
+
+value: pectus excavatum
+candidates: pectus excavatum
+
+value: peribronchial cuffing
+candidates: peribronchial cuffing | peribronchial thickening
+
+value: pericardial cyst
+candidates: pericardial cyst
+
+value: pericardial effusion
+candidates: pericardial effusion
+
+value: pericardial fat pad
+candidates: pericardial fat pad
+
+value: pericarditis
+candidates: pericarditis
+
+value: peripherally inserted central catheter placement
+candidates: picc line insertion
+
+value: medical pins
+candidates: pin
+
+value: plaque tissue
+candidates: plaque
+
+value: linear atelectasis
+candidates: plate-like atelectasis | subsegmental atelectasis
+
+value: calcification of pleura
+candidates: pleural calcification
+
+value: pleural diseases
+candidates: pleural disease
+
+value: pleural lesion
+candidates: pleural lesion
+
+value: mass of pleura
+candidates: pleural mass
+
+value: pleural plaque
+candidates: pleural plaque
+
+value: pleural scarring
+candidates: pleural scarring
+
+value: thickening of pleura
+candidates: pleural thickening
+
+value: air cyst
+candidates: pneumatocele
+
+value: gas retention
+candidates: pneumatosis
+
+value: pneumonectomy
+candidates: pneumonectomy
+
+value: pneumonia
+candidates: pneumonia
+
+value: pneumonitis
+candidates: pneumonitis
+
+value: pneumopericardium
+candidates: pneumopericardium
+
+value: pneumoperitoneum
+candidates: pneumoperitoneum
+
+value: pneumothorax
+candidates: pneumothorax
+
+value: postcholecystectomy syndrome
+candidates: post cholecystectomy
+
+value: postoperative change
+candidates: post-operative change | postoperative change
+
+value: process
+candidates: process
+
+value: pulmonary arterial hypertension
+candidates: pulmonary arterial hypertension
+
+value: dilatation of pulmonary artery (disorder)
+candidates: pulmonary artery dilatation | pulmonary artery enlargement
+
+value: pulmonary circulation
+candidates: pulmonary blood flow | pulmonary circulation
+
+value: pulmonary effusion
+candidates: pulmonary effusion
+
+value: pulmonary embolism
+candidates: pulmonary embolism | pulmonary embolus
+
+value: pulmonary hemorrhage
+candidates: pulmonary hemorrhage
+
+value: pulmonary hypertension
+candidates: pulmonary hypertension
+
+value: pulmonary interstitium
+candidates: pulmonary interstitium
+
+value: secondary malignant neoplasm of lung
+candidates: pulmonary metastasis
+
+value: pulmonary opacity
+candidates: pulmonary opacity
+
+value: pulmonary pathology
+candidates: pulmonary pathology
+
+value: pulmonary process
+candidates: pulmonary process
+
+value: pulmonary toxicity
+candidates: pulmonary toxicity
+
+value: tuberculosis, pulmonary
+candidates: pulmonary tuberculosis
+
+value: pulmonary vascular congestion
+candidates: pulmonary vascular congestion
+
+value: pulmonary vascular redistribution
+candidates: pulmonary vascular redistribution
+
+value: pulmonary veins
+candidates: pulmonary vein
+
+value: pulmonary venous congestion
+candidates: pulmonary venous congestion
+
+value: pulmonary venous hypertension
+candidates: pulmonary venous hypertension
+
+value: radiation fibrosis
+candidates: radiation fibrosis
+
+value: radiodensity
+candidates: radiodensity
+
+value: radiopacity
+candidates: radiopacity
+
+value: recurrence
+candidates: recurrence
+
+value: redistribution
+candidates: redistribution
+
+value: reexpansion pulmonary oedema
+candidates: reexpansion pulmonary edema
+
+value: resolution
+candidates: resolution
+
+value: respiratory distress syndrome
+candidates: respiratory distress syndrome
+
+value: respiratory tract infections
+candidates: respiratory tract infection
+
+value: reticulation
+candidates: reticulation
+
+value: retrolisthesis
+candidates: retrolisthesis
+
+value: deformity of rib
+candidates: rib deformity
+
+value: congenital fusion of ribs
+candidates: rib fusion
+
+value: somatic dysfunction of rib
+candidates: rib lesion
+
+value: excision of rib
+candidates: rib resection
+
+value: rib synostosis
+candidates: rib synostosis
+
+value: right-sided pleural effusion
+candidates: right-sided pleural effusion | right_pleural_effusion
+
+value: rotation
+candidates: rotation
+
+value: rotator cuff tears
+candidates: rotator cuff tear
+
+value: sarcoidosis
+candidates: sarcoid | sarcoidosis
+
+value: fracture of scapula
+candidates: scapula fracture | scapular fracture
+
+value: scar tissue
+candidates: scar
+
+value: scattering, radiation
+candidates: scatter radiation
+
+value: sclerosis
+candidates: sclerosis
+
+value: sclerotic lesion
+candidates: sclerotic lesion
+
+value: scoliosis, unspecified
+candidates: scoliosis
+
+value: screw
+candidates: screw
+
+value: septal thickening
+candidates: septal thickening
+
+value: septic embolus
+candidates: septic embolus
+
+value: shadow
+candidates: shadow
+
+value: physical shift
+candidates: shift
+
+value: shoulder dislocation
+candidates: shoulder dislocation
+
+value: shrapnel
+candidates: shrapnel
+
+value: skin fold (procedure)
+candidates: skin fold
+
+value: skin lesion
+candidates: skin lesion
+
+value: subcutaneous emphysema
+candidates: soft tissue emphysema | subcutaneous emphysema
+
+value: lesion of soft tissue
+candidates: soft tissue lesion
+
+value: soft tissue mass
+candidates: soft tissue mass
+
+value: soft tissue swelling
+candidates: soft tissue swelling
+
+value: curvature of spine
+candidates: spinal curvature
+
+value: deformity of spine
+candidates: spinal deformity | spine deformity
+
+value: spinal fusion (procedure)
+candidates: spinal fusion
+
+value: splenomegaly
+candidates: spleen enlargement | splenomegaly
+
+value: splenic granuloma
+candidates: splenic granuloma
+
+value: spondylolisthesis
+candidates: spondylolisthesis
+
+value: spondylosis
+candidates: spondylosis
+
+value: stent graft
+candidates: stent graft
+
+value: sternal dehiscence
+candidates: sternal dehiscence
+
+value: fracture of sternum
+candidates: sternal fracture | sternum fracture
+
+value: study change
+candidates: study change
+
+value: subarachnoid hemorrhage
+candidates: subarachnoid hemorrhage
+
+value: subcutaneous air
+candidates: subcutaneous air
+
+value: subcutaneous edema
+candidates: subcutaneous edema
+
+value: subdiaphragmatic free air
+candidates: subdiaphragmatic free air
+
+value: hematoma, subdural
+candidates: subdural hemorrhage
+
+value: subpleural interstitial thickening
+candidates: subpleural scarring
+
+value: surgical material
+candidates: surgical material
+
+value: suture line
+candidates: suture line
+
+value: supraventricular tachycardia
+candidates: svt
+
+value: swan-ganz catheter tip
+candidates: swan-ganz catheter tip
+
+value: transcatheter aortic valve replacement
+candidates: tavr
+
+value: tuberculosis
+candidates: tb | tuberculosis
+
+value: tendinitis
+candidates: tendinitis
+
+value: tension
+candidates: tension
+
+value: tension pneumothorax
+candidates: tension pneumothorax
+
+value: thoracic aorta calcification
+candidates: thoracic aorta calcification | thoracic aortic calcification
+
+value: aortic aneurysm, thoracic
+candidates: thoracic aortic aneurysm
+
+value: dissection, thoracic aorta
+candidates: thoracic aortic dissection
+
+value: thoracic kyphosis
+candidates: thoracic kyphosis
+
+value: thoracic scoliosis
+candidates: thoracic scoliosis
+
+value: fracture of thoracic spine
+candidates: thoracic spine fracture
+
+value: thoracic vertebral fracture
+candidates: thoracic vertebral fracture
+
+value: thoracolumbar scoliosis
+candidates: thoracolumbar scoliosis
+
+value: thoracotomy
+candidates: thoracotomy
+
+value: thymic tissue
+candidates: thymic tissue
+
+value: goiter
+candidates: thyroid enlargement
+
+value: mass of thyroid gland
+candidates: thyroid mass
+
+value: thyroid nodule
+candidates: thyroid nodule
+
+value: tortuosity
+candidates: tortuosity
+
+value: cancellous bone
+candidates: trabecula
+
+value: calcification of trachea
+candidates: tracheal calcification
+
+value: trachea displaced
+candidates: tracheal deviation | tracheal displacement
+
+value: tracheal narrowing
+candidates: tracheal narrowing
+
+value: transparent (qualitative)
+candidates: transparency
+
+value: trauma
+candidates: trauma
+
+value: traumatic injury
+candidates: traumatic injury
+
+value: annuloplasty of tricuspid valve
+candidates: tricuspid valve annuloplasty
+
+value: tricuspid valve prosthesis
+candidates: tricuspid valve prosthesis
+
+value: plastic repair of tricuspid valve
+candidates: tricuspid valvuloplasty
+
+value: abnormality of the vasculature
+candidates: vascular abnormality
+
+value: vascular clip
+candidates: vascular clip
+
+value: vasodilation
+candidates: vascular dilatation
+
+value: hyperemia
+candidates: vascular engorgement
+
+value: vascularity
+candidates: vascularity
+
+value: vasculitis
+candidates: vasculitis
+
+value: venous engorgement
+candidates: venous congestion | venous engorgement
+
+value: ventilation, function (observable entity)
+candidates: ventilation
+
+value: ventricular enlargement
+candidates: ventricular enlargement
+
+value: ventricular hypertrophy
+candidates: ventricular hypertrophy
+
+value: compression fracture of vertebral column
+candidates: vertebral body compression | vertebral compression | vertebral compression fracture
+
+value: collapse of vertebra
+candidates: vertebral collapse
+
+value: vertebral deformity
+candidates: vertebral deformity
+
+value: spinal fractures
+candidates: vertebral fracture
+
+value: spinal fusion
+candidates: vertebral fusion
+
+value: vertebral lesion
+candidates: vertebral lesion
+
+value: vertebral sclerosis
+candidates: vertebral sclerosis
+
+value: wedging of vertebra
+candidates: vertebral wedging
+
+value: viral process
+candidates: viral process
+
+value: weakness
+candidates: weakness
+
+value: wheezing
+candidates: wheeze
+
+value: white blood cell number - finding
+candidates: white blood cell count
+
+value: whiteout
+candidates: whiteout
+
+value: worsening (qualifier value)
+candidates: worsen
+
+value: distal third of esophagus
+candidates: distal esophagus
+
+value: fundus
+candidates: fundus
+
+value: pyloric antrum
+candidates: gastric antrum
+
+value: cardia of stomach
+candidates: gastric cardia
+
+value: gastroduodenal junction
+candidates: gastroduodenal junction
+
+value: inferior vena cava structure
+candidates: inferior vena cava
+
+value: ventricular septum
+candidates: interventricular septum
+
+value: jejunum
+candidates: jejunum
+
+value: structure of jugular vein
+candidates: jugular vein
+
+value: junctional
+candidates: junction
+
+value: lobar pulmonary artery
+candidates: lobar pulmonary artery
+
+value: low superior vena cava
+candidates: low superior vena cava
+
+value: proximal third of esophagus
+candidates: proximal esophagus
+
+value: proximal stomach
+candidates: proximal stomach
+
+value: pulmonary valve structure
+candidates: pulmonic valve
+
+value: subdiaphragmatic region
+candidates: subdiaphragmatic region
+
+value: wall of trachea
+candidates: tracheal wall
+
+value: walls of a building
+candidates: wall
+
+value: et tube
+candidates: Endotracheal tube | et_tube | ett
+
+value: et tube tip
+candidates: endotracheal tube tip | ett tip
+
+value: ng tube tip
+candidates: nasogastric tube tip
+
+value: ng tube side port
+candidates: ng tube side hole
+
+value: dobbhoff catheter
+candidates: dobhoff catheter
+
+value: enteric tube
+candidates: enteric catheter
+
+value: feed tube
+candidates: Feeding tube
+
+value: g-tube
+candidates: Gastrostomy tube
+
+value: peg tube
+candidates: percutaneous endoscopic gastrostomy tube
+
+value: swan ganz
+candidates: ganz catheter | swan catheter | swan-ganz
+
+value: Pulmonary artery flotation catheter
+candidates: swan-ganz line
+
+value: cvl
+candidates: central_venous_line
+
+value: central venous access line
+candidates: vascular access line | venous access line
+
+value: central catheter
+candidates: Central venous catheter, device | central venous catheter (CVC) sets
+
+value: ij line
+candidates: internal jugular line
+
+value: ij central line
+candidates: internal jugular central line
+
+value: ij central venous catheter
+candidates: internal jugular central venous catheter
+
+value: ij central venous line
+candidates: internal jugular central venous line
+
+value: ij catheter
+candidates: internal jugular catheter
+
+value: ij sheath
+candidates: internal jugular sheath | jugular sheath
+
+value: ij cordis
+candidates: cordis
+
+value: right_internal_jugular_line
+candidates: rij line
+
+value: subclavian line
+candidates: subclavian central line
+
+value: subclavian central venous catheter
+candidates: subclavian venous catheter
+
+value: hd catheter
+candidates: Hemodialysis catheter
+
+value: ij dialysis catheter
+candidates: internal jugular dialysis catheter
+
+value: picc_line
+candidates: picc catheter | picc_line_catheter
+
+value: peripherally insert central catheter
+candidates: Peripherally inserted central catheter (physical object)
+
+value: port-a-cath catheter
+candidates: Port-A-Cath | porta cath | porta-a cath
+
+value: mediport
+candidates: mediport catheter
+
+value: infusion port
+candidates: central venous infusion port
+
+value: pigtail
+candidates: Pigtail Catheters | Pigtail Drain
+
+value: pigtail pleural catheter
+candidates: pig-tailed pleural catheter | pleural pigtail catheter
+
+value: pigtail pleural drain
+candidates: pigtail pleural drainage catheter
+
+value: pleural drainage catheter
+candidates: Pleural catheter
+
+value: pericardial drain
+candidates: pericardial_drain
+
+value: sternotomy wire
+candidates: median sternotomy wire | sternal wire
+
+value: post sternotomy wire
+candidates: post-sternotomy wire
+
+value: Fiducial Markers
+candidates: surgical fiducial marker
+
+value: fiducial seed
+candidates: Fiducial
+
+value: aortic stent graft
+candidates: endovascular aortic graft | intra-aortic stent graft
+
+value: aorta stent
+candidates: Aortic stent
+
+value: aortic valvular prosthesis
+candidates: Aortic valve prosthesis | prosthetic aortic valve
+
+value: corevalve
+candidates: aortic core valve
+
+value: HEART-VALVE, MECHANICAL
+candidates: Heart Valve Prosthesis | Prosthetic valve
+
+value: Mitral valve prosthesis
+candidates: mitral valve prosthesis/clip
+
+value: cardiac pacer
+candidates: cardiac pacing device | chest pacer | pacer device | pacing device
+
+value: pacemaker/defibrillator
+candidates: aicd/ pacemaker device | pacemaker/icd device
+
+value: Automatic Implantable Cardioverter-Defibrillators
+candidates: Implantable defibrillator | aicd device | icd device
+
+value: pacer lead
+candidates: Cardiac pacemaker lead | pacemaker_lead | pacing lead
+
+value: cardiac device lead
+candidates: cardiac lead
+
+value: epicardial lead
+candidates: Epicardial pacing lead | epicardial pacing wire
+
+value: transvenous pacemaker lead
+candidates: transvenous pacer lead
+
+value: dual lead pacemaker
+candidates: dual lead pacing device | dual-lead pacemaker | dual-lead pacer
+
+value: dual lumen catheter
+candidates: dual-lumen catheter
+
+value: trach tube
+candidates: Tracheostomy tube
+
+value: tracheal cannula
+candidates: tracheostomy cannula
+
+value: Tracheal tube
+candidates: ventilatory tube
+
+value: ivc filter
+candidates: Vena Cava Filters | inferior vena caval umbrella filter
+
+value: vp shunt catheter
+candidates: Ventriculoperitoneal catheter
+
+value: fusion hardware
+candidates: spinal fusion hardware
+
+value: cervical hardware
+candidates: cervical spinal hardware | cervical spine hardware
+
+value: cervical fusion hardware
+candidates: cervical spinal fusion hardware | cervical spine fusion hardware
+
+value: acromiohumeral interval
+candidates: acromial humeral interval
+
+value: Pericardial effusion
+candidates: pericardial_effusion
+
+value: large effusion
+candidates: large_effusion
+
+value: Pulmonary Edema
+candidates: pulmonary_edema
+
+value: Subcutaneous air
+candidates: Subcutaneous Emphysema
+
+value: azygos vein distension
+candidates: azygos vein distention | azygous vein distention
+
+value: azygous fissure
+candidates: Azygos fissure
+
+value: azygous lobe
+candidates: Azygos lobe of lung
+
+value: bowel dilatation
+candidates: bowel dilation
+
+value: aorta tortuosity
+candidates: Tortuous aorta
+
+value: aorta elongate
+candidates: aorta elongation
+
+value: aorta calcification
+candidates: Calcification of the aorta
+
+value: aortic valvular calcification
+candidates: Aortic valve calcification
+
+value: clavicule fracture
+candidates: Fracture of clavicle
+
+value: atelectasis/ scarring
+candidates: atelectasis/scarring
+
+value: bibasal atelectasis
+candidates: bibasal_atelectasis
+
+value: bibasilar atelectasis
+candidates: bibasilar_atelectasis
+
+value: low lung volume
+candidates: low_lung_volume
+
+value: low inspiratory volume
+candidates: low_inspiratory_volume
+
+value: clear lung
+candidates: clear_lung
+
+value: cardiac silhouette size
+candidates: cardiac_silhouette_size
+
+value: cardiac silhouette enlargement
+candidates: enlargement of the cardiac silhouette
+
+value: cardio mediastinal silhouette
+candidates: cardio-mediastinal silhouette | cardiomediastinal silhouette
+
+value: cardiac mediastinal silhouette
+candidates: cardiomediastinal silhouette
+
+value: cardiomediastinal contour
+candidates: cardiomediastinal_contour
+
+value: hilar/mediastinal abnormality
+candidates: hilar mediastinal abnormality
+
+value: mediastinal/hilar abnormality
+candidates: mediastinal hilar abnormality
+
+value: dish related change
+candidates: dish-related change
+
+value: post surgical change
+candidates: post-surgical change
+
+value: post radiation change
+candidates: post-radiation change
+
+value: pleuro parenchymal scarring
+candidates: pleuro-parenchymal scarring
+
+value: air fluid collection
+candidates: air-fluid collection
+
+value: free intra-abdominal air
+candidates: free intraperitoneal air | intra-abdominal free air
+
+value: free intraperitoneal gas
+candidates: free subdiaphragmatic gas
+
+value: subdiaphragmatic air
+candidates: subdiaphragmatic gas
+
+value: blunt costophrenic angle
+candidates: costophrenic angle blunt
+
+value: cp angle
+candidates: Costophrenic angle
+
+value: cp angle blunt
+candidates: costophrenic angle blunt
+
+value: caval-atrial junction
+candidates: cavoatrial junction
+
+value: svc ra junction
+candidates: ra svc junction | ra/svc junction | svc-ra junction | svc/ra junction
+
+value: svc/cavoatrial junction
+candidates: superior vena cava cavoatrial junction
+
+value: hila
+candidates: Hilum
+
+value: hilar area
+candidates: hilar region
+
+value: hemithorace
+candidates: hemi thorax
+
+value: Subdiaphragmatic region
+candidates: subdiaphragmatic space
+
+value: Descending aorta
+candidates: Descending thoracic aorta
+
+value: ascend aorta
+candidates: ascend thoracic aorta
+
+value: Bronchial tree
+candidates: Bronchial system
+
+value: main stem bronchu
+candidates: mainstem bronchu
+

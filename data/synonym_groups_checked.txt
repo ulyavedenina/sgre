@@ -1,0 +1,134 @@
+et tube | et_tube | ett | Endotracheal tube
+et tube tip | ett tip | endotracheal tube tip
+ng_tube | ngt | Nasogastric tube | nasogastric tube
+ng tube tip | nasogastric tube tip
+ng tube side port | ng tube side hole
+dobbhoff tube | dobhoff tube | doboff tube | dobhoff type tube
+dobbhoff catheter | dobhoff catheter
+enteric tube | enteric catheter
+feed tube | Feeding tube
+Gastric Tube | gastric tube
+g-tube | Gastrostomy tube
+peg tube | percutaneous endoscopic gastrostomy tube
+oro gastric tube | orogastric tube | og tube
+swan ganz | swan-ganz | ganz catheter | swan catheter
+Pulmonary artery flotation catheter | swan-ganz line
+cvl | central_venous_line
+central venous access line | venous access line | vascular access line
+central catheter | Central venous catheter, device | central venous catheter (CVC) sets
+ij line | internal jugular line
+ij central line | internal jugular central line
+ij central venous catheter | internal jugular central venous catheter
+ij central venous line | internal jugular central venous line
+ij catheter | internal jugular catheter
+ij sheath | internal jugular sheath | jugular sheath
+ij cordis | cordis
+right_internal_jugular_line | rij line
+subclavian line | subclavian central line
+subclavian central venous catheter | subclavian venous catheter
+subclavian central venous line | subclavian central line
+hd catheter | Hemodialysis catheter
+ij dialysis catheter | internal jugular dialysis catheter
+picc_line | picc catheter | picc_line_catheter
+peripherally insert central catheter | Peripherally inserted central catheter (physical object)
+port-a-cath catheter | Port-A-Cath | porta cath | porta-a cath
+mediport | mediport catheter
+infusion port | central venous infusion port
+pigtail | Pigtail Catheters | Pigtail Drain
+pigtail pleural catheter | pleural pigtail catheter | pig-tailed pleural catheter
+pigtail pleural drain | pigtail pleural drainage catheter
+pleural drainage catheter | Pleural catheter
+pericardial drain | pericardial_drain
+sternotomy wire | sternal wire | median sternotomy wire
+post sternotomy wire | post-sternotomy wire
+Fiducial Markers | surgical fiducial marker
+fiducial seed | Fiducial
+Embolization coil, device | Coil Device | endovascular coil
+aortic stent graft | endovascular aortic graft | intra-aortic stent graft
+aorta stent | Aortic stent
+aortic valvular prosthesis | Aortic valve prosthesis | prosthetic aortic valve
+corevalve | aortic core valve
+HEART-VALVE, MECHANICAL | Heart Valve Prosthesis | Prosthetic valve
+Mitral valve prosthesis | mitral valve prosthesis/clip
+cardiac pacer | chest pacer | pacer device | pacing device | cardiac pacing device
+pacemaker/defibrillator | pacemaker/icd device | aicd/ pacemaker device
+Automatic Implantable Cardioverter-Defibrillators | Implantable defibrillator | icd device | aicd device
+pacer lead | pacing lead | pacemaker_lead | Cardiac pacemaker lead
+cardiac device lead | cardiac lead
+epicardial lead | Epicardial pacing lead | epicardial pacing wire
+transvenous pacemaker lead | transvenous pacer lead
+dual lead pacemaker | dual-lead pacemaker | dual-lead pacer | dual lead pacing device
+dual lumen catheter | dual-lumen catheter
+trach tube | Tracheostomy tube
+tracheal cannula | tracheostomy cannula
+Tracheal tube | ventilatory tube
+Intra-aortic balloon pump, device | aortic balloon pump | Intra-Aortic Balloon Pumping
+ivc filter | inferior vena caval umbrella filter | Vena Cava Filters
+vp shunt catheter | Ventriculoperitoneal catheter
+Suture Anchors | anchor screw | orthopedic anchor
+fusion hardware | spinal fusion hardware
+spinal fixation device | spine fixation hardware | vertebral fixation device
+cervical hardware | cervical spine hardware | cervical spinal hardware
+cervical fusion hardware | cervical spine fusion hardware | cervical spinal fusion hardware
+Acromioclavicular joint structure | acromioclavicular joint
+acromiohumeral interval | acromial humeral interval
+x-ray of chest: pleural effusion | pleural_effusion
+Pericardial effusion | pericardial_effusion
+large effusion | large_effusion
+right-sided pleural effusion | right_pleural_effusion
+Pulmonary Edema | pulmonary_edema
+Ground glass opacity | ground-glass opacity
+Subcutaneous air | Subcutaneous Emphysema
+azygos vein distension | azygos vein distention | azygous vein distention
+azygous fissure | Azygos fissure
+azygous lobe | Azygos lobe of lung
+bowel dilatation | bowel dilation
+colon distension | colon distention
+aorta tortuosity | Tortuous aorta
+aorta elongate | aorta elongation
+aorta calcification | Calcification of the aorta
+coronary artery calcification | Calcification of coronary artery
+aortic valvular calcification | Aortic valve calcification
+clavicule fracture | Fracture of clavicle
+atelectasis/ scarring | atelectasis/scarring
+bibasal atelectasis | bibasal_atelectasis
+bibasilar atelectasis | bibasilar_atelectasis
+low lung volume | low_lung_volume
+low inspiratory volume | low_inspiratory_volume
+clear lung | clear_lung
+heart size | heart_size | cardiac size
+cardiac silhouette size | cardiac_silhouette_size
+cardiac silhouette enlargement | enlargement of the cardiac silhouette
+cardio mediastinal silhouette | cardio-mediastinal silhouette | cardiomediastinal silhouette
+cardiac mediastinal silhouette | cardiomediastinal silhouette
+cardiomediastinal contour | cardiomediastinal_contour
+hilar/mediastinal abnormality | hilar mediastinal abnormality
+mediastinal/hilar abnormality | mediastinal hilar abnormality
+dish related change | dish-related change
+post surgical change | post-surgical change
+post radiation change | post-radiation change
+pleuro parenchymal scarring | pleuro-parenchymal scarring
+air fluid level (finding) | air-fluid level
+air fluid collection | air-fluid collection
+free intra-abdominal air | free intraperitoneal air | intra-abdominal free air
+free intraperitoneal gas | free subdiaphragmatic gas
+subdiaphragmatic air | subdiaphragmatic gas
+blunt costophrenic angle | costophrenic angle blunt
+costophrenic sinus | costophrenic sulcus
+cp angle | Costophrenic angle
+cp angle blunt | costophrenic angle blunt
+caval-atrial junction | cavoatrial junction
+svc ra junction | svc-ra junction | svc/ra junction | ra svc junction | ra/svc junction
+svc/cavoatrial junction | superior vena cava cavoatrial junction
+gastroesophageal junction | Esophagogastric Junction
+hila | Hilum
+hilar area | hilar region
+perihilar area | perihilar region | perihilar
+hemithorace | hemi thorax
+hemidiaphragm | Structure of hemidiaphragm
+Subdiaphragmatic region | subdiaphragmatic space
+Thoracic spine structure | thoracic spine region
+Descending aorta | Descending thoracic aorta
+ascend aorta | ascend thoracic aorta
+Bronchial tree | Bronchial system
+main stem bronchu | mainstem bronchu

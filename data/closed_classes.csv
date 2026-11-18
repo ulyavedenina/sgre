@@ -1,0 +1,12 @@
+name;values
+hasacquisitionmode;portable, standard
+haschangedstatus;improved, new, persistent, replaced, stabilized, unchanged, worse
+hasdistribution;diffuse, focal, multifocal, patchy
+haslaterality;bilateral, unilateral, left, right, midline
+hasmorphology;calcified, hazy, metallic, radiolucent, radiopaque, translucent, ill-defined, well-defined, lobulated, notched, smooth, spiculated, bullous, cavitary, cystic, nodular, reticular, reticulonodular, annular, concave, convex, curvilinear, cylindrical, fusiform, linear, ovoid, plate-like, round, spiral-coil, tubular, wedge
+haspatientposition;semi-erect, sitting-upright, supine, upright
+haspresence;absent, present, uncertain
+hasprojection;ap, pa, decubitus, lateral, lordotic, oblique
+hasregion;central, lower, middle, peripheral, upper
+hasseverity;minimal, mild, moderate, marked, severe
+hassizeunit;cm, mm, %

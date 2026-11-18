@@ -1,0 +1,779 @@
+---
+title: 'MedAI: Tables and Plots for MICCAI Submission'
+output:
+  html_document: 
+    df_print: kable
+    keep_md: true
+  pdf_document: default
+params:
+  dataset: "mimic"
+---
+
+```{r setup, include=FALSE}
+library(dplyr)
+library(ggplot2)
+library(stringtools)
+library(stringi)
+knitr::opts_chunk$set(echo = FALSE, error = TRUE, message = FALSE, warning = FALSE, cache = FALSE)
+dir.create("tex", showWarnings = FALSE)   # output folder for the LaTeX tables and CSV files
+
+# extract vlm raw_logits and transform to a prediction
+pdf = readRDS(paste0("pdf_", params$dataset, ".Rds"))
+unique(pdf$vlm)
+pdf$vlm[pdf$vlm == "medgemma27"] = "medgemma27B"
+mean(pdf$is_test)
+pdf$correct = as.integer(pdf$correct)
+library(tidyr)
+
+cat(unique(pdf$mod))
+
+# Add rows for "binary" vlm prediction: we always assume
+# ill_pred = 1 is correct.
+# For correctness-AUC this is a constant predictor and is therefore excluded
+# from the AUC tables below.
+pdf_vlm_binary = pdf %>% 
+  filter(mod == "vlm_prob") %>%
+  mutate(mod = "vlm_binary", pred = 1)
+
+pdf = bind_rows(pdf, pdf_vlm_binary)
+
+tmp = pdf %>% filter(mod == "mlp")
+tmp %>% group_by(disease) %>% summarize(n())
+
+mod_levels = union(c("grf", "mlp", "xgboost", "vlm_prob", "ip_isotonic", "ip_platt", "vlm_binary"), unique(pdf$mod))
+
+vlm_levels = union(c("medgemma27B"), unique(pdf$vlm))
+
+pdf = pdf %>%
+  mutate(
+    mod = factor(mod, levels = mod_levels, ordered = TRUE),
+    vlm = factor(vlm, levels = vlm_levels, ordered = TRUE)
+  )
+
+brier = function(y, p) mean((y - p)^2)
+
+brier_skill = function(y, p) {
+  pi = mean(y)
+  bs = brier(y, p)
+  bs_ref = pi * (1 - pi)
+  1 - bs / bs_ref
+}
+
+source("analysis_tools.R")
+```
+
+```{r fig.height=5, echo=FALSE, include=FALSE}
+library(pROC)
+library(gt)
+
+# AUC for correctness prediction:
+# pred is a prediction for correct, so we evaluate pred against correct.
+# This is directly comparable to the Python MLP AUC values in mlp_summary.txt.
+#
+# We exclude calibration-only models here, as in the previous disease-AUC table.
+# We also exclude vlm_binary because it is a constant predictor pred = 1, so
+# ROC/AUC is not meaningful for it.
+auc_df = grouped_auc_ci(
+  pdf %>%
+    filter(!has.substr(mod, "isotonic")) %>%
+    filter(mod != "vlm_binary"),
+  true_col = "correct",
+  score_col = "pred",
+  grp_cols = c("disease", "vlm", "mod"),
+  conf_level = 0.95,
+  p_ref_mod = "vlm_prob"
+)
+
+## HOLM: adjust the DeLong P values for multiple comparisons (one family = one model vs vlm_prob,
+## all VLMs x findings of this dataset). NAs are ignored.
+auc_df = auc_df %>%
+  group_by(mod) %>%
+  mutate(p_holm = p.adjust(pval, method = "holm")) %>%
+  ungroup()
+
+
+auc_df = auc_df %>%
+  mutate(
+    sig_star = p_to_sig_star(p_holm),  ## HOLM
+    lab = paste0(round(auc, 2), " ", sig_star)
+  ) %>%
+  mutate(
+    mod = factor(mod, levels = mod_levels, ordered = TRUE),
+    vlm = factor(vlm, levels = vlm_levels, ordered = TRUE)
+  )
+
+library(tidyr)
+auc_wide = pivot_wider(
+  auc_df %>%
+    mutate(auc = lab) %>%
+    select(mod, disease, vlm, auc),
+  names_from = "vlm",
+  values_from = "auc"
+) %>%
+  arrange(disease, mod)
+
+auc_wide
+
+auc_agg = auc_df %>%
+  group_by(vlm, mod) %>%
+  summarize(
+    auc = paste0(round(mean(auc, na.rm = TRUE), 2)),
+    .groups = "drop"
+  )
+
+auc_agg_wide = pivot_wider(
+  auc_agg %>% select(mod, vlm, auc),
+  names_from = "vlm",
+  values_from = "auc"
+) %>%
+  arrange(mod)
+
+auc_delta = auc_df %>%
+  group_by(vlm, disease) %>%
+  mutate(
+    auc_vlm_prob = auc[mod == "vlm_prob"],
+    auc_delta = auc - auc[mod == "vlm_prob"]
+  ) %>%
+  ungroup()
+
+# 1) Build metrics per (mod, vlm)
+delta_long = auc_delta %>%
+  filter(mod != "vlm_prob") %>%
+  group_by(mod, vlm) %>%
+  summarize(
+    n_total = n(),
+    n_no_disease = sum(is.na(auc_delta)),
+    mean_delta = mean(auc_delta, na.rm = TRUE),
+    min_delta = suppressWarnings(min(auc_delta, na.rm = TRUE)),
+    max_delta = suppressWarnings(max(auc_delta, na.rm = TRUE)),
+    n_sig_01 = sum(pval <= 0.01, na.rm = TRUE),
+    n_sig_05 = sum(pval <= 0.05, na.rm = TRUE),
+    n_sig_holm = sum(p_holm <= 0.05, na.rm = TRUE),  ## HOLM
+    .groups = "drop"
+  ) %>%
+  mutate(
+    # guard against all-NA auc_delta for a cell
+    min_delta = ifelse(is.infinite(min_delta), NA_real_, min_delta),
+    max_delta = ifelse(is.infinite(max_delta), NA_real_, max_delta)
+  )
+
+# 2) Turn into subrows per mod, then widen so vlm are columns
+delta_pretty = bind_rows(
+  delta_long %>%
+    transmute(
+      mod,
+      metric = "No disease",
+      vlm,
+      value = paste0(n_no_disease)
+    ),
+  delta_long %>%
+    transmute(
+      mod,
+      metric = "Mean AUC improvement",
+      vlm,
+      value = paste0(round(mean_delta, 3))
+    ),
+  delta_long %>%
+    transmute(
+      mod,
+      metric = "Range AUC improvement",
+      vlm,
+      value = ifelse(
+        is.na(min_delta) | is.na(max_delta),
+        "NA",
+        paste0(round(min_delta, 2), " to ", round(max_delta, 2))
+      )
+    ),
+  delta_long %>%
+    transmute(
+      mod,
+      metric = "No. significant (1%)",
+      vlm,
+      value = paste0(n_sig_01, " / ", n_total)
+    ),
+  delta_long %>%
+    transmute(
+      mod,
+      metric = "No. significant (5%)",
+      vlm,
+      value = paste0(n_sig_05, " / ", n_total)
+    ),
+  delta_long %>%   ## HOLM
+    transmute(mod, metric = "No. significant (Holm, 5%)",
+              vlm, value = paste0(n_sig_holm, " / ", n_total))
+) %>%
+  pivot_wider(names_from = vlm, values_from = value) %>%
+  arrange(
+    mod,
+    match(
+      metric,
+      c(
+        "No disease",
+        "Mean AUC improvement",
+        "Range AUC improvement",
+        "No. significant (1%)",
+        "No. significant (5%)"
+      )
+    )
+  )
+
+# 3) Render with gt: mod as row-group, metric as subrow label
+delta_auc_tbl =
+  delta_pretty %>%
+  gt(groupname_col = "mod", rowname_col = "metric") %>%
+  tab_stubhead(label = "Metric") %>%
+  cols_align(align = "left", columns = everything()) %>%
+  tab_options(
+    row_group.as_column = FALSE,
+    table.font.size = px(13),
+    data_row.padding = px(3)
+  ) %>%
+  opt_row_striping() %>%
+  tab_style(
+    style = cell_text(weight = "bold"),
+    locations = cells_row_groups()
+  )
+
+
+if (FALSE) {
+  delta_df = auc_delta %>%
+    filter(mod != "vlm_prob") %>%
+    group_by(mod, vlm) %>%
+    summarize(
+      max = max(auc_delta, na.rm = TRUE),
+      min = min(auc_delta, na.rm = TRUE),
+      num_sig = sum(pval <= 0.01),
+      num = n(),
+      lab = paste0(round(min, 2), " to ", round(max, 2), "(", num_sig, " of ", num, " significant at 1%)"),
+      .groups = "drop"
+    )
+
+  delta_wide = pivot_wider(
+    delta_df %>% select(mod, vlm, lab),
+    names_from = "vlm",
+    values_from = "lab"
+  ) %>%
+    arrange(mod)
+}
+```
+
+# Descriptive statistics and VLM raw performance
+
+```{r results="asis"}
+
+desc = pdf %>%
+  filter(mod == "grf") %>%
+  group_by(disease, vlm, pred_ill) %>%
+  summarize(
+    n = n(),
+    correct = mean(correct, na.rm = TRUE),
+    .groups = "drop"
+  ) %>%
+  mutate(
+    pred_ill = case_when(
+      pred_ill == 1 ~ "+",
+      pred_ill == 0 ~ "-"
+    )
+  )
+
+library(dplyr)
+library(tidyr)
+library(stringi)
+library(gt)
+
+# 1) Reshape to wide: one row per (disease, pred_ill), two cols per vlm (n, mean_correct)
+vlm_levels = unique(desc$vlm)
+
+desc_wide =
+  desc %>%
+  mutate(pred_ill = factor(pred_ill, levels = c("-", "+"))) %>%
+  arrange(disease, pred_ill) %>%
+  pivot_wider(
+    id_cols = c(disease, pred_ill),
+    names_from = vlm,
+    values_from = c(n, correct),
+    names_glue = "{vlm}__{.value}"
+  )
+
+# 2) Build column labels (repeat "n" / "correct" under each vlm spanner)
+n_cols = names(desc_wide)[stri_endswith_fixed(names(desc_wide), "__n")]
+mc_cols = names(desc_wide)[stri_endswith_fixed(names(desc_wide), "__correct")]
+
+col_labels = c(
+  setNames(rep("n", length(n_cols)), n_cols),
+  setNames(rep("correct", length(mc_cols)), mc_cols)
+)
+
+library(gt)
+
+# 3) Create gt table with disease as row groups, pred_ill as sub-rows
+tbl =
+  desc_wide %>%
+  gt(rowname_col = "pred_ill", groupname_col = "disease") %>%
+  tab_stubhead(label = "pred_ill") %>%
+  cols_label(.list = col_labels) %>%
+  fmt_number(columns = all_of(n_cols), decimals = 0, use_seps = TRUE) %>%
+  fmt_percent(columns = all_of(mc_cols), decimals = 1)
+
+# 4) Add one spanner per vlm over its two subcolumns
+for (v in vlm_levels) {
+  tbl =
+    tbl %>%
+    tab_spanner(
+      label = v,
+      columns = c(paste0(v, "__n"), paste0(v, "__correct"))
+    )
+}
+
+writeLines(as.character(gt::as_latex(tbl)), "tex/desc_table.tex")
+tbl
+```
+
+# Correctness AUC averaged over all diseases
+
+We compute the AUC for predicting whether the VLM prediction is correct.
+
+That is, we evaluate `pred` against `correct`.
+
+We only use test data generated with 5-fold cross validation.
+
+Here are the average correctness AUCs over all diseases for all models and VLMs.
+
+```{r}
+auc_agg_wide
+```
+
+# Correctness AUC improvement compared to vlm_prob across diseases
+
+```{r}
+delta_auc_tbl
+```
+
+In most cases the improvement of correctness AUC compared to VLM probabilities is significant at a 1% level.
+
+## Correctness AUC increase by our random forest compared to `vlm_prob` level
+
+```{r fig.height=5, fig.width=5}
+auc_delta %>%
+  filter(mod == "grf") %>%
+  ggplot(aes(x = auc_vlm_prob, y = auc_delta)) + 
+  geom_hline(yintercept = 0) +
+  geom_smooth(method = "lm", se = FALSE, color = "blue") +
+  geom_point() +
+  xlab("Correctness AUC VLM Prob.") +
+  ylab("Correctness AUC increase") +
+  theme_bw()
+```
+
+We see that the correctness AUC increases tend to be larger if the original correctness prediction is worse.
+
+# Correctness AUC for all diseases, models and VLMs
+
+```{r}
+auc_wide
+```
+
+Notes: The significance stars after the AUC show at which significance level the AUC of the model is different from the AUC of `vlm_prob`.
+
+# Brier Score and calibration curves: Disease Prediction
+
+```{r fig.height=25, fig.width=15, echo=FALSE}
+num_quantiles = 20
+use_pdf = pdf %>%
+  filter(is_test) %>%
+  filter(mod %in% c("grf", "mlp", "ip_platt", "ip_isotonic")) %>%
+  mutate(
+    pred = case_when(
+      pred_ill == 1 ~ pred,
+      pred_ill == 0 ~ 1 - pred
+    )
+  )
+  
+group_cols = c("disease", "vlm", "mod")
+
+bin_df <- use_pdf %>%
+  group_by(across(all_of(group_cols))) %>%
+  mutate(
+    pred_ntile = dplyr::ntile(pred, num_quantiles)
+  ) %>%
+  group_by(across(all_of(c(group_cols, "pred_ntile")))) %>%
+  summarize(
+    bin_size = n(),
+    mean_correct = mean(true_ill),
+    mean_pred = mean(pred),
+    .groups = "drop"
+  )
+
+brier_df = use_pdf %>%
+  group_by(across(all_of(group_cols))) %>%
+  summarize(
+    brier = brier(true_ill, pred),
+    bss = brier_skill(true_ill, pred),
+    lab = paste0(round(brier, 2)),
+    .groups = "drop"
+  ) %>%
+  mutate(x = 0.97, y = 0.2)
+
+
+brier_paired_pval = function(y, p1, p2, test = "t") {
+  d = (y - p1)^2 - (y - p2)^2
+  d = d[is.finite(d)]
+  if (length(d) < 5) return(NA_real_)
+  
+  if (test == "t") {
+    suppressWarnings(
+      t.test(d)$p.value
+    )
+  } else {
+    suppressWarnings(
+      wilcox.test(d, alternative = "two.sided", exact = FALSE)$p.value
+    )
+  }
+}
+
+
+if (FALSE) {
+  temp1 = use_pdf %>%
+    filter(mod == "grf", vlm == "medgemma27B", disease == "pneumonia") %>%
+    arrange(index)
+  
+  temp2 = use_pdf %>%
+    filter(mod == "ip_platt", vlm == "medgemma27B", disease == "pneumonia") %>%
+    arrange(index)
+
+  all(temp1$true_ill == temp2$true_ill)
+}
+
+
+p_to_sig_star_simple = function(p) {
+  if (is.na(p)) return("")
+  if (p <= 0.001) return("***")
+  if (p <= 0.01) return("**")
+  if (p <= 0.05) return("*")
+  ""
+}
+
+# Compute per-(disease, vlm) p-values comparing grf vs ip_platt (paired on the same rows)
+brier_compare_df = function(df, group_cols = c("disease", "vlm"),
+                            mod1 = "grf", mod2 = "ip_platt") {
+
+  # Keep only the two models and align by row identity
+  d1 = df %>%
+    filter(mod == mod1) %>%
+    select(all_of(group_cols), index, y1 = true_ill, p1 = pred)
+
+  d2 = df %>%
+    filter(mod == mod2) %>%
+    select(all_of(group_cols), index, y2 = true_ill, p2 = pred)
+
+  joined = inner_join(d1, d2, by = c(group_cols, "index"))
+
+  joined %>%
+    group_by(across(all_of(group_cols))) %>%
+    summarize(
+      pval = brier_paired_pval(y = y1, p1 = p1, p2 = p2),
+      .groups = "drop"
+    ) %>%
+    mutate(sig_star_brier = vapply(pval, p_to_sig_star_simple, character(1))) %>%
+    mutate(mod = mod1)
+}
+
+# ---- Add p-values + stars to the Brier output ----
+
+# Compute p-values per (disease, vlm)
+brier_pvals = bind_rows(
+  brier_compare_df(
+    df = use_pdf,
+    group_cols = c("disease", "vlm"),
+    mod1 = "ip_platt",
+    mod2 = "grf"
+  ),
+  brier_compare_df(
+    df = use_pdf,
+    group_cols = c("disease", "vlm"),
+    mod1 = "ip_isotonic",
+    mod2 = "grf"
+  )
+)
+
+## HOLM: adjust the Brier P values within each comparison (Platt vs RF, isotonic vs RF, temperature vs RF)
+brier_pvals = brier_pvals %>%
+  group_by(mod) %>%
+  mutate(p_holm = p.adjust(pval, method = "holm")) %>%
+  ungroup() %>%
+  mutate(sig_star_brier = vapply(p_holm, p_to_sig_star_simple, character(1)))
+
+
+brier_df = use_pdf %>%
+  group_by(across(all_of(group_cols))) %>%
+  summarize(
+    brier = brier(true_ill, pred),
+    bss = brier_skill(true_ill, pred),
+    .groups = "drop"
+  ) %>%
+  left_join(brier_pvals, by = c("disease", "vlm", "mod")) %>%
+  mutate(
+    sig_star_brier = ifelse(!is.na(sig_star_brier), sig_star_brier, ""),
+    lab = paste0(round(brier, 4), sig_star_brier),
+    x = 0.97,
+    y = 0.2
+  )
+
+# If you want the wide table to show stars, widen "lab" (not the numeric brier):
+brier_wide = pivot_wider(
+  brier_df %>%
+    filter(mod %in% c("grf", "mlp", "ip_platt", "ip_isotonic")) %>%
+    select(mod, disease, vlm, brier = lab),
+  names_from = "vlm",
+  values_from = "brier"
+) %>%
+  arrange(disease, mod)
+
+library(gt)
+
+brier_tbl =
+  brier_wide %>%
+  gt(rowname_col = "mod", groupname_col = "disease") %>%
+  tab_stubhead(label = "Model") %>%
+  cols_align(align = "center", columns = -c(mod, disease))
+
+writeLines(as_latex(brier_tbl), "tex/tab_brier_scores.tex")
+```
+
+# Comparison of Brier Scores by disease and VLM
+
+```{r}
+brier_wide
+```
+
+## Average BSS over all diseases
+
+```{r}
+brier_df %>% 
+  group_by(vlm, mod) %>%
+  summarize(bss = round(mean(bss, na.rm = TRUE), 3), .groups = "drop")
+```
+
+```{r fig.width=12, fig.height=12}
+m = 1
+library(ggplot2)
+
+ggplot(
+  bin_df %>% filter(disease %in% c("atelectasis", "cardiomegaly")),
+  aes(x = mean_pred, y = mean_correct)
+) +
+  geom_abline(slope = 1, intercept = 0) +
+  geom_point() +
+  xlim(c(0, m)) +
+  ylim(c(0, m)) +
+  theme_bw() +
+  xlab("Predicted disease probabilities") +
+  ylab("Mean disease share in bin") +
+  geom_text(
+    data = brier_df %>% filter(disease %in% c("atelectasis", "cardiomegaly")),
+    aes(x = x, y = y, label = lab),
+    hjust = 1
+  ) +
+  ggtitle("Calibration plots") +
+  facet_grid(disease + mod ~ vlm)
+```
+
+# Brier Skill Score (BSS) and calibration curves: Correctness
+
+Brier skill score measures calibration quality. We measure calibration for correctness.
+
+```{r fig.height=25, fig.width=15, echo=FALSE}
+num_quantiles = 20
+use_pdf = pdf %>%
+  filter(is_test) %>%
+  filter(mod %in% c("grf", "ip_platt", "mlp")) 
+  
+group_cols = c("disease", "vlm", "mod")
+
+bin_df <- use_pdf %>%
+  group_by(across(all_of(group_cols))) %>%
+  mutate(
+    pred_ntile = dplyr::ntile(pred, num_quantiles)
+  ) %>%
+  group_by(across(all_of(c(group_cols, "pred_ntile")))) %>%
+  summarize(
+    bin_size = n(),
+    mean_correct = mean(correct),
+    mean_pred = mean(pred),
+    .groups = "drop"
+  )
+
+brier_df = use_pdf %>%
+  group_by(across(all_of(group_cols))) %>%
+  summarize(
+    bss = brier_skill(correct, pred),
+    lab = paste0("BSS: ", round(bss, 2)),
+    .groups = "drop"
+  ) %>%
+  mutate(x = 0.97, y = 0.2)
+```
+
+```{r}
+brier_df %>% 
+  group_by(vlm, mod) %>%
+  summarize(bss = round(mean(bss, na.rm = TRUE), 3), .groups = "drop")
+```
+
+### Calibration plots for example diseases
+
+```{r fig.width=12, fig.height=12}
+m = 1
+library(ggplot2)
+
+ggplot(
+  bin_df %>% filter(disease %in% c("atelectasis", "cardiomegaly")),
+  aes(x = mean_pred, y = mean_correct)
+) +
+  geom_abline(slope = 1, intercept = 0) +
+  geom_point() +
+  xlim(c(0, m)) +
+  ylim(c(0, m)) +
+  theme_bw() +
+  xlab("Predicted correctness probabilities") +
+  ylab("Mean correctness in bin") +
+  geom_text(
+    data = brier_df %>% filter(disease %in% c("atelectasis", "cardiomegaly")),
+    aes(x = x, y = y, label = lab),
+    hjust = 1
+  ) +
+  ggtitle("Calibration plots") +
+  facet_grid(disease + mod ~ vlm)
+```
+
+# Meta-models vs CC Platt (Holm-adjusted)
+
+```{r}
+## Models compared with CC Platt: all columns of Supplementary Table 1.
+## Rows are sorted by index, so that roc.test pairs the same study-finding pairs (paired DeLong).
+auc_vs_cc = grouped_auc_ci(
+  pdf %>%
+    filter(mod %in% c("fa_platt", "grf", "grf_no_prob", "xgboost", "logit_ridge", "vlm_prob")) %>%
+    arrange(disease, vlm, mod, index),
+  true_col = "correct", score_col = "pred", grp_cols = c("disease", "vlm", "mod"),
+  conf_level = 0.95, p_ref_mod = "fa_platt") %>%
+  group_by(mod) %>% mutate(p_holm = p.adjust(pval, method = "holm")) %>% ungroup()
+
+## Per-finding markers vs CC Platt for Supplementary Table 1:
+## * significantly higher, dagger significantly lower than CC Platt (Holm-adjusted P < 0.05)
+cc_markers = auc_vs_cc %>%
+  left_join(auc_vs_cc %>% filter(mod == "fa_platt") %>% select(disease, vlm, auc_cc = auc),
+            by = c("disease", "vlm")) %>%
+  filter(mod != "fa_platt") %>%
+  mutate(sig_cc = case_when(
+    !is.na(p_holm) & p_holm < 0.05 & auc > auc_cc ~ "*",
+    !is.na(p_holm) & p_holm < 0.05 & auc < auc_cc ~ "\u2020",
+    TRUE ~ ""))
+
+dir.create("tex", showWarnings = FALSE)
+write.csv(
+  cc_markers %>% transmute(dataset = params$dataset, disease, vlm = as.character(vlm),
+                           mod = as.character(mod), auc, auc_cc, pval, p_holm, sig_cc),
+  paste0("tex/correctness_auc_vs_ccplatt_", params$dataset, ".csv"),
+  row.names = FALSE, fileEncoding = "UTF-8")
+
+## Per-finding table: AUC of every model, markers vs CC Platt (Holm-adjusted),
+## CC Platt's own AUC as the reference row
+cc_wide = bind_rows(
+  auc_vs_cc %>% filter(mod == "fa_platt") %>%
+    transmute(mod = "fa_platt (reference)", disease, vlm = as.character(vlm),
+              lab = sprintf("%.2f", auc)),
+  cc_markers %>%
+    transmute(mod = as.character(mod), disease, vlm = as.character(vlm),
+              lab = paste0(sprintf("%.2f", auc), sig_cc))
+) %>%
+  pivot_wider(names_from = vlm, values_from = lab) %>%
+  arrange(disease, mod)
+cc_wide
+```
+
+Notes: \* significantly higher and † significantly lower AUC than CC Platt (`fa_platt`), paired DeLong test with Holm correction across the model-finding pairs of the dataset, separately for each model.
+
+```{r}
+
+auc_vs_cc %>%
+  left_join(auc_vs_cc %>% filter(mod == "fa_platt") %>% select(disease, vlm, auc_cc = auc),
+            by = c("disease", "vlm")) %>%
+  filter(mod != "fa_platt") %>%
+  mutate(group = ifelse(vlm %in% c("mg27_aligned", "mg4_aligned", "mg15_aligned"),
+                        "medical", "general")) %>%
+  group_by(mod, group) %>%
+  summarize(better = sum(auc > auc_cc & p_holm < 0.05, na.rm = TRUE),
+            worse  = sum(auc < auc_cc & p_holm < 0.05, na.rm = TRUE),
+            n = n(), .groups = "drop")
+```
+
+# Difference in mean correctness AUC vs CC Platt (paired bootstrap, Holm-adjusted)
+
+```{r}
+# ---- Difference in mean correctness AUC (over findings): paired bootstrap, Holm across VLMs ----
+# For each VLM: studies are resampled within each finding, the AUCs of `mod` and `ref_mod` are
+# computed on the same resample, averaged over findings, and their difference is recorded.
+
+fast_auc = function(y, s) {
+  # Mann-Whitney AUC (ties count 1/2), equivalent to pROC with direction "<"
+  n1 = sum(y == 1); n0 = sum(y == 0)
+  if (n1 == 0 || n0 == 0) return(NA_real_)
+  r = rank(s)
+  (sum(r[y == 1]) - n1 * (n1 + 1) / 2) / (n1 * n0)
+}
+
+mean_auc_delta_boot = function(pdf, mod, ref_mod, B = 1000, seed = 1) {
+  set.seed(seed)
+  wide = pdf %>%
+    filter(mod %in% c(!!mod, !!ref_mod)) %>%
+    mutate(m = ifelse(mod == !!mod, "p_mod", "p_ref"), vlm = as.character(vlm)) %>%
+    select(vlm, disease, index, correct, m, pred) %>%
+    pivot_wider(names_from = m, values_from = pred) %>%
+    filter(!is.na(p_mod), !is.na(p_ref))                  # pairs present for both models
+  bind_rows(lapply(split(wide, wide$vlm), function(dv) {
+    by_dz = split(dv, dv$disease)
+    est = mean(sapply(by_dz, function(d) fast_auc(d$correct, d$p_mod) - fast_auc(d$correct, d$p_ref)), na.rm = TRUE)
+    boots = replicate(B, mean(sapply(by_dz, function(d) {
+      i = sample.int(NROW(d), replace = TRUE)
+      fast_auc(d$correct[i], d$p_mod[i]) - fast_auc(d$correct[i], d$p_ref[i])
+    }), na.rm = TRUE))
+    p = min(1, 2 * min(mean(boots <= 0), mean(boots >= 0)))   # two-sided bootstrap P value
+    tibble(vlm = dv$vlm[1], mod = mod, ref_mod = ref_mod, delta = est,
+           lo = unname(quantile(boots, 0.025, na.rm = TRUE)), hi = unname(quantile(boots, 0.975, na.rm = TRUE)),
+           pval = max(p, 1 / B))                              # resolution limited by B
+  }))
+}
+
+## Bootstrap for every meta-model vs CC Platt (B = 1000; use e.g. B = 200 for a quick trial)
+B_BOOT = 1000
+meta_mods = intersect(c("grf", "grf_no_prob", "xgboost", "logit_ridge"), unique(as.character(pdf$mod)))
+mean_delta = bind_rows(lapply(meta_mods, function(m)
+    mean_auc_delta_boot(pdf, mod = m, ref_mod = "fa_platt", B = B_BOOT))) %>%
+  group_by(mod) %>%
+  mutate(p_holm = p.adjust(pval, method = "holm")) %>%      # across the 8 VLMs, per model
+  ungroup() %>%
+  mutate(sig = case_when(p_holm < 0.05 & delta > 0 ~ "*",
+                         p_holm < 0.05 & delta < 0 ~ "\u2020", TRUE ~ ""),
+         cell = sprintf("%+.3f (%.3f to %.3f)%s", delta, lo, hi, sig))
+
+## Averaged correctness AUC with significance vs CC Platt
+## (* significantly higher, dagger significantly lower than CC Platt; paired bootstrap, Holm)
+avg_auc_sig = auc_df %>%
+  mutate(mod = as.character(mod), vlm = as.character(vlm)) %>%
+  group_by(mod, vlm) %>%
+  summarize(auc = mean(auc, na.rm = TRUE), .groups = "drop") %>%
+  left_join(mean_delta %>% select(mod, vlm, sig), by = c("mod", "vlm")) %>%
+  mutate(lab = paste0(sprintf("%.3f", auc), ifelse(is.na(sig), "", sig))) %>%
+  select(mod, vlm, lab) %>%
+  pivot_wider(names_from = vlm, values_from = lab) %>%
+  arrange(match(mod, c("vlm_prob", "fa_platt", meta_mods)))
+avg_auc_sig
+
+## Differences in mean AUC vs CC Platt with 95% CI
+mean_delta %>% select(mod, vlm, cell) %>% pivot_wider(names_from = vlm, values_from = cell)
+
+dir.create("tex", showWarnings = FALSE)
+write.csv(mean_delta %>% mutate(dataset = params$dataset),
+          paste0("tex/mean_correctness_auc_delta_vs_ccplatt_", params$dataset, ".csv"),
+          row.names = FALSE, fileEncoding = "UTF-8")
+```
