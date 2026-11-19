@@ -29,18 +29,16 @@ The folder `data/` contains everything needed to reproduce our samples and featu
 
 | File | Content |
 |---|---|
-| `test_10k.csv` | **Construction set**: the 10,000 MIMIC-CXR studies used to build the feature space (despite its name) |
+| `test_10k.csv` | **Construction set**: the 10,000 MIMIC-CXR studies used to build the feature space |
 | `20k_random_mimic.csv` | Evaluation set, MIMIC-CXR: 20,000 studies |
 | `20k_random_chexpert.csv` | Evaluation set, CheXpert: 20,000 studies |
 | `schema_instruction.pdf` | Annotation schema: classes, allowed values and relations |
 | `closed_classes.csv` | Allowed values of the closed classes of the schema |
 | `grouped_features_inference.txt` | **Final feature space**: 368 features of 177 entities with their allowed values |
 | `llm_feat_200-100.csv` | Variable importance of the candidate features, used for the feature selection |
-| `umls_candidates_open_classes_man_cleaned_checked_radlex.csv` | Reviewed UMLS and RadLex matches of the open terms |
+| `umls_candidates_open_classes_man_cleaned_checked_radlex.csv` | Reviewed UMLS matches and RadLex matches of the open terms |
 | `synonym_groups_checked.txt`, `canonical_synonym_map_checked.txt` | Reviewed synonym groups and the resulting canonical map |
 | `Radlex.csv` | RadLex terms used for matching |
-
-The construction and evaluation sets of MIMIC-CXR share no patients. The three identifier files use `;` as separator.
 
 ---
 
@@ -80,7 +78,7 @@ papermill <notebook>.ipynb runs/<run_name>.ipynb -p NAME value -p NAME value
 papermill --help-notebook <notebook>.ipynb    # lists the parameters of a notebook
 ```
 
-Run the notebooks from their own folder, so that relative paths such as `../data/` resolve. The executed copies in `runs/` can contain printed data, so keep them out of version control.
+Run the notebooks from their own folder, so that relative paths such as `../data/` resolve.
 
 ### Stage 1: feature space construction (`compile_features/`)
 
@@ -89,12 +87,12 @@ The feature space used in the paper is provided in `data/grouped_features_infere
 | Step | Notebook / script | What it does |
 |---|---|---|
 | 1 | `annotate_json.ipynb` | MedGemma-27B-text converts each report into a JSON annotation following the schema |
-| 2 | `text_cleaning_feature.ipynb` | Normalizes the annotations and standardizes the open terms with UMLS, RadLex and synonym groups. **Interactive:** contains two manual review steps (see the notebook) |
+| 2 | `text_cleaning_feature.ipynb` | Normalizes the annotations and standardizes the open terms with UMLS, RadLex and synonym groups. **Interactive:** contains two manual review steps |
 | 3 | `feature_extraction.ipynb` | Converts the cleaned annotations into features |
 | 4 | `gt_collection.ipynb` | Derives the reference labels of the 11 findings from the reports |
 | 5 | `compile_data.ipynb` | Merges labels and features into one table |
-| 6 | `metamodels/prepare_data_llm.R`, `metamodels/llm_est.R` | Random forests per finding and their variable importance (`llm_feat_200-100.csv`) |
-| 7 | `get_features.ipynb` | Selects the features and writes the feature space with its allowed values |
+| 6 | `metamodels/prepare_data_llm.R`, `metamodels/llm_est.R` | Random forests per finding and their variable importance |
+| 7 | `get_features.ipynb` | Selects the features and writes the feature space with its allowed values. The selection used in the paper is provided in `data/llm_feat_200-100.csv` |
 
 For step 6, save the table of step 5 as `metamodels/data_raw_llm/llm_10k.csv` and run in R, from `metamodels/`:
 
@@ -109,9 +107,9 @@ Run for each dataset and VLM:
 
 | Step | Notebook | What it does |
 |---|---|---|
-| 1 | `gt_collection.ipynb` | Reference labels of the 11 findings from the reports (once per dataset) |
+| 1 | `gt_collection.ipynb` | Reference labels of the 11 findings from the reports |
 | 2 | `vlm_prediction.ipynb` | Prediction and confidence score of the VLM for each finding |
-| 3 | `feature_prediction.ipynb` | The VLM infers the values of all 368 features (vLLM, constrained decoding) |
+| 3 | `feature_prediction.ipynb` | The VLM infers the values of all 368 features |
 | 4 | `compile_data.ipynb` | Merges labels, predictions and features |
 | 5 | `feature_extraction.ipynb` | Brings the inferred features into the format of the meta-models |
 
@@ -125,8 +123,6 @@ papermill feature_prediction.ipynb runs/feat_mg4.ipynb -p MODEL_CHOICE mg4 \
   -p INPUT_CSV studies.csv -p OUTPUT_DIR out -p OUTPUT_FILENAME feat_mg4.csv
 ```
 
-The batch sizes used in the paper are listed at the top of `vlm_prediction.ipynb`. The settings of the feature inference are stored per model in `feature_prediction.ipynb` and selected with `MODEL_CHOICE`.
-
 **Hand-off to stage 3:** save the final table of each VLM as `vlm_features_<VLM>_disease_removed.csv` (the VLM name is read from the file name) in
 
 - `metamodels/data_raw_vlm/` for MIMIC-CXR,
@@ -137,42 +133,27 @@ The batch sizes used in the paper are listed at the top of `vlm_prediction.ipynb
 Run in R from `metamodels/`, for `dataset = "mimic"` and `dataset = "chexpert"`:
 
 ```r
-source("prep_vlm_di_dat.R"); run_prep_vlm_di_dat("mimic")   # one table per finding
-source("pred_correct.R");    run_pred_correct("mimic")      # meta-models, baselines, 5-fold cross-validation -> pdf_mimic.Rds
+source("prep_vlm_di_dat.R"); run_prep_vlm_di_dat("mimic")
+source("pred_correct.R");    run_pred_correct("mimic")
 
 rmarkdown::render("medai_miccai_with_holm.Rmd",    params = list(dataset = "mimic"))   # diagnostic AUC, Brier score
 rmarkdown::render("correctness_auc_with_holm.Rmd", params = list(dataset = "mimic"))   # correctness AUC
 ```
 
-Then, once both datasets are done:
-
 ```bash
-Rscript bootstrap_ci.R mimic        # confidence intervals and tests of the means over findings (Tables 1 and 2)
-Rscript bootstrap_ci.R chexpert
 Rscript run_mean_difference.R       # failure-mode analysis on both datasets
 ```
-
-All output folders are created automatically.
 
 | Output | Content |
 |---|---|
 | `pdf_<dataset>.Rds` | Out-of-sample predictions of all meta-models and baselines |
-| `tex/` | Tables and per-finding results with significance tests |
-| `ci_results_<dataset>.csv`, `ci_tests_<dataset>.csv` | Bootstrap confidence intervals and tests |
 | `md_results/` | Failure modes, their effect sizes and figures |
 
 ---
 
 ## Demo
 
-`demo/00025252_053.png` is a chest radiograph from the public [NIH ChestX-ray14](https://nihcc.app.box.com/v/ChestXray-NIHCC) dataset. To test the inference notebooks without credentialed data, create a CSV with one row,
-
-```csv
-file_path,image_paths
-00025252_053,['../demo/00025252_053.png']
-```
-
-and pass it as `INPUT_CSV` to `vlm_prediction.ipynb` (with `-p IMAGE_PATHS_COLUMN image_paths`) and to `feature_prediction.ipynb`. The meta-models cannot be demonstrated, because they are trained on MIMIC-CXR and CheXpert, which require credentialed access.
+`demo/run_demo.ipynb` runs the finding prediction and the feature inference on `demo/00025252_053.png`, a chest radiograph from the public [NIH ChestX-ray14](https://nihcc.app.box.com/v/ChestXray-NIHCC) dataset, so the inference can be tested without credentialed data. Open it from the `demo/` folder and run all cells. The results are saved in `demo/output/`. The meta-models cannot be demonstrated, because they are trained on MIMIC-CXR and CheXpert, which require credentialed access.
 
 ---
 
@@ -183,7 +164,3 @@ If you use this code, please cite our paper. The reference will be added upon pu
 ## License
 
 See `LICENSE`.
-
-## Acknowledgements
-
-This work was funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation), GRK 3012, 520750254. The demo image is from the NIH ChestX-ray14 dataset, provided by the NIH Clinical Center.
