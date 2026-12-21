@@ -159,7 +159,19 @@ Rscript run_mean_difference.R       # failure-mode analysis on both datasets
 
 ## Citation
 
-If you use this code, please cite our paper. The reference will be added upon publication.
+If you use this code, please cite:
+
+```bibtex
+@misc{vedenina2026semanticallygroundedreliabilityestimation,
+      title={Semantically Grounded Reliability Estimation for Medical Vision-Language Models},
+      author={Uliana Vedenina and Sebastian Kranz and Birte Glimm and Ina Vernikouskaya and Cagri Cöltekin and Catharina Lisson and Joachim Strobel and Jonas Plathow and Timo Ropinski},
+      year={2026},
+      eprint={2612.30349},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.30349},
+}
+```
 
 ## License
 
